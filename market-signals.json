@@ -1,118 +1,167 @@
 {
-  "generated_at_utc": "2026-12-04T21:17:10.409156+00:00",
+  "generated_at_utc": "2026-12-05T13:56:25.477506+00:00",
   "live_signals": {
     "english_news": [
+      {
+        "source": "CNBC Top News",
+        "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+        "summary": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
+        "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+        "published": "Sat, 05 Dec 2026 13:52:30 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Trump names Michael Waltz as White House press secretary",
+        "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+        "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+        "published": "Sat, 05 Dec 2026 12:01:15 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+        "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+        "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+        "published": "Sat, 05 Dec 2026 12:00:01 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "AI is changing the labor market — even if it’s not killing jobs",
+        "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+        "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+        "published": "Sat, 05 Dec 2026 13:00:01 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+        "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
+        "link": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+        "published": "Sat, 05 Dec 2026 13:40:53 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+        "summary": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
+        "link": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+        "published": "Sat, 05 Dec 2026 12:15:49 GMT"
+      },
       {
         "source": "CNBC Top News",
         "title": "Bitcoin faces a race against time to prepare for quantum threat",
         "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
         "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-        "published": "Fri, 04 Dec 2026 20:52:17 GMT"
+        "published": "Fri, 04 Dec 2026 21:28:07 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-        "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
-        "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-        "published": "Fri, 04 Dec 2026 21:11:46 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-        "summary": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
-        "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-        "published": "Fri, 04 Dec 2026 20:51:32 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-        "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
-        "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-        "published": "Fri, 04 Dec 2026 20:44:17 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-        "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-        "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-        "published": "Fri, 04 Dec 2026 20:45:30 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "How cryptography guards what matters most: Visualization",
-        "summary": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
-        "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
-        "published": "Fri, 04 Dec 2026 17:38:35 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
-        "summary": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
-        "link": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
-        "published": "Fri, 04 Dec 2026 19:53:37 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
-        "summary": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
-        "link": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
-        "published": "Fri, 04 Dec 2026 21:05:59 GMT"
+        "title": "State Department's new passport agencies — its first in over a decade — may save money for last-minute travelers",
+        "summary": "The State Department is opening a passport agency in Kansas City on Dec. 14, the first of six new ones planned through 2028.",
+        "link": "https://www.cnbc.com/2026/12/05/state-department-new-passport-agencies.html",
+        "published": "Sat, 05 Dec 2026 13:35:01 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Five killed in explosion at Russian nuclear centre, officials say",
-        "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-        "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 04 Dec 2026 18:19:52 GMT"
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+        "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 05 Dec 2026 12:28:39 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 04 Dec 2026 21:13:36 GMT"
+        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+        "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+        "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 05 Dec 2026 11:46:11 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+        "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+        "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 05 Dec 2026 10:04:08 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Highway tunnel fire in China kills 26, state media reports",
+        "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+        "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 05 Dec 2026 06:05:38 GMT"
       },
       {
         "source": "BBC World",
         "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
         "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
         "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 04 Dec 2026 20:13:49 GMT"
+        "published": "Sat, 05 Dec 2026 03:48:08 GMT"
       },
       {
         "source": "BBC World",
-        "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-        "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-        "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 04 Dec 2026 19:02:19 GMT"
+        "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+        "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+        "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 05 Dec 2026 10:59:40 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-        "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-        "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 04 Dec 2026 18:34:47 GMT"
+        "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+        "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+        "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 05 Dec 2026 08:54:40 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-        "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-        "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 04 Dec 2026 21:14:42 GMT"
+        "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+        "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+        "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 05 Dec 2026 03:44:06 GMT"
       },
       {
-        "source": "BBC World",
-        "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-        "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
-        "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 04 Dec 2026 14:55:25 GMT"
+        "source": "CoinDesk",
+        "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+        "summary": "",
+        "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+        "published": "Sat, 05 Dec 2026 13:00:00 +0000"
       },
       {
-        "source": "BBC World",
-        "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-        "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-        "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 04 Dec 2026 20:54:46 GMT"
+        "source": "CoinDesk",
+        "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+        "summary": "",
+        "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+        "published": "Sat, 05 Dec 2026 09:00:00 +0000"
+      },
+      {
+        "source": "CoinDesk",
+        "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+        "summary": "",
+        "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+        "published": "Sat, 05 Dec 2026 02:11:09 +0000"
+      },
+      {
+        "source": "CoinDesk",
+        "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+        "summary": "",
+        "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+        "published": "Sat, 05 Dec 2026 01:33:03 +0000"
+      },
+      {
+        "source": "CoinDesk",
+        "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+        "summary": "",
+        "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+        "published": "Fri, 04 Dec 2026 23:59:34 +0000"
+      },
+      {
+        "source": "CoinDesk",
+        "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+        "summary": "",
+        "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+        "published": "Fri, 04 Dec 2026 23:51:40 +0000"
+      },
+      {
+        "source": "CoinDesk",
+        "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+        "summary": "",
+        "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+        "published": "Fri, 04 Dec 2026 23:08:22 +0000"
       },
       {
         "source": "CoinDesk",
@@ -122,60 +171,11 @@
         "published": "Fri, 04 Dec 2026 20:22:40 +0000"
       },
       {
-        "source": "CoinDesk",
-        "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-        "summary": "",
-        "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-        "published": "Fri, 04 Dec 2026 17:11:04 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
-        "summary": "",
-        "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-        "published": "Fri, 04 Dec 2026 16:40:07 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-        "summary": "",
-        "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-        "published": "Fri, 04 Dec 2026 15:10:31 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-        "summary": "",
-        "link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-        "published": "Fri, 04 Dec 2026 13:32:32 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-        "summary": "",
-        "link": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-        "published": "Fri, 04 Dec 2026 12:17:26 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-        "summary": "",
-        "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-        "published": "Fri, 04 Dec 2026 11:55:07 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-        "summary": "",
-        "link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-        "published": "Fri, 04 Dec 2026 11:20:46 +0000"
-      },
-      {
         "source": "Cointelegraph",
-        "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8FC70J7MM9A71X9NDVGCHMF/running-token.png\" /></p><p>Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.</p>",
-        "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 04 Dec 2026 20:39:45 +0000"
+        "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bronx man charged with $6M crypto theft in Coinbase impersonation fraud\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg\" /></p><p>The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.</p>",
+        "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sat, 05 Dec 2026 10:23:00 +0000"
       }
     ],
     "chinese_news": [],
@@ -183,58 +183,58 @@
       {
         "source": "Hacker News",
         "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-        "summary": "score: 573, comments: 379",
+        "summary": "score: 937, comments: 633",
         "link": "https://an.dywa.ng/ecc.html",
-        "score": 573
+        "score": 937
       },
       {
         "source": "Hacker News",
-        "title": "Intellectual Debt After Generative AI",
-        "summary": "score: 376, comments: 294",
-        "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-        "score": 376
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "summary": "score: 688, comments: 339",
+        "link": "https://echo.ls/dots-cwc/",
+        "score": 688
       },
       {
         "source": "Hacker News",
-        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-        "summary": "score: 265, comments: 113",
-        "link": "https://cleanyour.tv",
-        "score": 265
+        "title": "Google Play Integrity locks out alternative operating systems",
+        "summary": "score: 410, comments: 174",
+        "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+        "score": 410
       },
       {
         "source": "Hacker News",
-        "title": "An OS with no threads: The Actor Model",
-        "summary": "score: 259, comments: 139",
-        "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
-        "score": 259
+        "title": "Attention Costs $100k",
+        "summary": "score: 382, comments: 170",
+        "link": "https://tornikeo.com/your-attention-costs-100k/",
+        "score": 382
       },
       {
         "source": "Hacker News",
-        "title": "Into which trinitarian heresy hath ye fallen?",
-        "summary": "score: 198, comments: 122",
-        "link": "https://blesswrong.com",
-        "score": 198
+        "title": "California to require businesses to provide customers with human support",
+        "summary": "score: 213, comments: 124",
+        "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+        "score": 213
       },
       {
         "source": "Hacker News",
-        "title": "Claude still falls for old jailbreak exploits",
-        "summary": "score: 183, comments: 85",
-        "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-        "score": 183
+        "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+        "summary": "score: 163, comments: 56",
+        "link": "https://bspicesim.com/",
+        "score": 163
       },
       {
         "source": "Hacker News",
-        "title": "Wax: A User-Friendly Syntax for WebAssembly",
-        "summary": "score: 143, comments: 32",
-        "link": "https://tarides.com/blog/2026-11-26-wax/",
-        "score": 143
+        "title": "What broke when I enabled PQC for Git and SSH",
+        "summary": "score: 155, comments: 61",
+        "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+        "score": 155
       },
       {
         "source": "Hacker News",
-        "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-        "summary": "score: 133, comments: 40",
-        "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-        "score": 133
+        "title": "NSA, NIST, and post-quantum cryptography",
+        "summary": "score: 144, comments: 18",
+        "link": "https://blog.cr.yp.to/20220805-nsa.html",
+        "score": 144
       }
     ],
     "crypto_trending": [
@@ -252,33 +252,33 @@
       },
       {
         "source": "CoinGecko Trending",
-        "title": "World Liberty Financial (WLFI)",
-        "summary": "market cap rank: 127",
-        "link": "https://www.coingecko.com/en/coins/world-liberty-financial"
-      },
-      {
-        "source": "CoinGecko Trending",
         "title": "Ethereum (ETH)",
-        "summary": "market cap rank: 2",
+        "summary": "market cap rank: 3",
         "link": "https://www.coingecko.com/en/coins/ethereum"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "NEAR Protocol (NEAR)",
-        "summary": "market cap rank: 21",
-        "link": "https://www.coingecko.com/en/coins/near"
+        "title": "Starknet (STRK)",
+        "summary": "market cap rank: 105",
+        "link": "https://www.coingecko.com/en/coins/starknet"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Official Trump (TRUMP)",
-        "summary": "market cap rank: 139",
-        "link": "https://www.coingecko.com/en/coins/official-trump"
+        "title": "Zcash (ZEC)",
+        "summary": "market cap rank: 11",
+        "link": "https://www.coingecko.com/en/coins/zcash"
       },
       {
         "source": "CoinGecko Trending",
         "title": "Bittensor (TAO)",
-        "summary": "market cap rank: 41",
+        "summary": "market cap rank: 43",
         "link": "https://www.coingecko.com/en/coins/bittensor"
+      },
+      {
+        "source": "CoinGecko Trending",
+        "title": "Hyperliquid (HYPE)",
+        "summary": "market cap rank: 10",
+        "link": "https://www.coingecko.com/en/coins/hyperliquid"
       }
     ]
   },
@@ -286,6 +286,6 @@
     "prediction_markets_to_watch": [],
     "market_questions_to_create": [],
     "investment_theses": [],
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhP3UsPP8Fsruc12n8sS, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChihF28Uruz77GKauD5bX, path: /v1/messages, type: invalid_request_error)"
   }
 }
