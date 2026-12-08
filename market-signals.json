@@ -1,76 +1,111 @@
 {
-  "generated_at_utc": "2026-12-08T06:56:36.793209+00:00",
+  "generated_at_utc": "2026-12-08T23:51:34.589359+00:00",
   "live_signals": {
     "english_news": [
       {
         "source": "CNBC Top News",
-        "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-        "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
-        "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-        "published": "Tue, 08 Dec 2026 00:00:31 GMT"
+        "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+        "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
+        "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+        "published": "Mon, 07 Dec 2026 20:42:19 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-        "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
-        "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-        "published": "Tue, 08 Dec 2026 06:31:53 GMT"
+        "title": "Congress scrambles to avoid government shutdown looming days away",
+        "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
+        "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+        "published": "Tue, 08 Dec 2026 23:16:52 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
-        "summary": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.",
-        "link": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
-        "published": "Tue, 08 Dec 2026 06:00:01 GMT"
+        "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+        "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+        "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+        "published": "Tue, 08 Dec 2026 22:38:45 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "U.S. State Department payment system hacked, shut down: NBC",
-        "summary": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
-        "link": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-        "published": "Tue, 08 Dec 2026 02:33:29 GMT"
+        "title": "Peterson: Why this could be the last boring Fed meeting",
+        "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+        "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+        "published": "Tue, 08 Dec 2026 16:05:05 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-        "summary": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors.",
-        "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
-        "published": "Tue, 08 Dec 2026 04:48:03 GMT"
+        "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+        "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+        "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+        "published": "Tue, 08 Dec 2026 19:52:12 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "China’s November import growth hit five-year high, outpacing exports for second month",
-        "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
-        "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-        "published": "Tue, 08 Dec 2026 04:22:53 GMT"
+        "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+        "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
+        "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+        "published": "Tue, 08 Dec 2026 23:26:02 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Australia charges man who allegedly hired private investigator to spy for China",
-        "summary": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
-        "link": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-        "published": "Tue, 08 Dec 2026 04:02:20 GMT"
+        "title": "Lululemon says it will exit footwear category, reports declining sales",
+        "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+        "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+        "published": "Tue, 08 Dec 2026 23:19:51 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-        "summary": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
-        "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
-        "published": "Tue, 08 Dec 2026 02:14:58 GMT"
+        "title": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+        "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
+        "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+        "published": "Tue, 08 Dec 2026 23:24:53 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Two years after Assad, optimism gives way to realism in Syria",
-        "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-        "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 08 Dec 2026 05:53:15 GMT"
+        "title": "World on borrowed time with AI safety, Microsoft warns",
+        "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+        "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 08 Dec 2026 17:47:05 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-        "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-        "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 08 Dec 2026 03:23:34 GMT"
+        "title": "Far right takes power in German state for first time since World War Two",
+        "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+        "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 08 Dec 2026 16:56:50 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+        "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+        "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 08 Dec 2026 18:58:15 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+        "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+        "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 08 Dec 2026 19:15:56 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+        "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+        "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 08 Dec 2026 17:18:43 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+        "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+        "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 08 Dec 2026 15:16:32 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+        "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+        "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 08 Dec 2026 19:31:06 GMT"
       },
       {
         "source": "BBC World",
@@ -80,187 +115,146 @@
         "published": "Tue, 08 Dec 2026 04:19:33 GMT"
       },
       {
-        "source": "BBC World",
-        "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-        "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-        "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 07 Dec 2026 13:10:26 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-        "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-        "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 07 Dec 2026 21:16:30 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "Belgian murderer swaps clothes with daughter to escape prison",
-        "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-        "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 07 Dec 2026 17:08:23 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "White House uses $300m in settlement funds for Trump's DC projects",
-        "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-        "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 07 Dec 2026 20:59:09 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-        "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-        "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 07 Dec 2026 11:28:46 GMT"
+        "source": "CoinDesk",
+        "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+        "summary": "",
+        "link": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
+        "published": "Tue, 08 Dec 2026 23:40:16 +0000"
       },
       {
         "source": "CoinDesk",
-        "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+        "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
         "summary": "",
-        "link": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
-        "published": "Tue, 08 Dec 2026 05:29:43 +0000"
+        "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+        "published": "Tue, 08 Dec 2026 22:50:56 +0000"
       },
       {
         "source": "CoinDesk",
-        "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+        "title": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
         "summary": "",
-        "link": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
-        "published": "Tue, 08 Dec 2026 05:21:11 +0000"
+        "link": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
+        "published": "Tue, 08 Dec 2026 18:29:00 +0000"
       },
       {
         "source": "CoinDesk",
-        "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
+        "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
         "summary": "",
-        "link": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
-        "published": "Tue, 08 Dec 2026 04:02:52 +0000"
+        "link": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+        "published": "Tue, 08 Dec 2026 17:07:13 +0000"
       },
       {
         "source": "CoinDesk",
-        "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+        "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
         "summary": "",
-        "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-        "published": "Tue, 08 Dec 2026 01:27:08 +0000"
+        "link": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+        "published": "Tue, 08 Dec 2026 16:30:22 +0000"
       },
       {
         "source": "CoinDesk",
-        "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
+        "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
         "summary": "",
-        "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-        "published": "Mon, 07 Dec 2026 23:21:40 +0000"
+        "link": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+        "published": "Tue, 08 Dec 2026 15:52:56 +0000"
       },
       {
         "source": "CoinDesk",
-        "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
+        "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
         "summary": "",
-        "link": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
-        "published": "Mon, 07 Dec 2026 19:09:10 +0000"
+        "link": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027",
+        "published": "Tue, 08 Dec 2026 15:30:25 +0000"
       },
       {
         "source": "CoinDesk",
-        "title": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
+        "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
         "summary": "",
-        "link": "https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt",
-        "published": "Mon, 07 Dec 2026 18:54:56 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
-        "summary": "",
-        "link": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
-        "published": "Mon, 07 Dec 2026 18:23:11 +0000"
+        "link": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
+        "published": "Tue, 08 Dec 2026 14:21:33 +0000"
       },
       {
         "source": "Cointelegraph",
-        "title": "Here’s what happened in crypto today",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 08 Dec 2026 06:00:00 +0000"
+        "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"GameStop empties Bitcoin holdings less than 18 months after first buy\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BYZMHB4FCTH4X4ZJBGEX15/hi-how-to-buy-bitcoin-gamestop.jpg\" /></p><p>GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.</p>",
+        "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 08 Dec 2026 23:35:03 +0000"
       }
     ],
     "chinese_news": [],
     "hacker_news": [
       {
         "source": "Hacker News",
-        "title": "Thank You HN: Six Years of Mathematics",
-        "summary": "score: 867, comments: 92",
-        "link": "https://news.ycombinator.com/item?id=50798828",
-        "score": 867
+        "title": "Tell HN: Ten years ago I asked HN for help",
+        "summary": "score: 1399, comments: 236",
+        "link": "https://news.ycombinator.com/item?id=50805617",
+        "score": 1399
       },
       {
         "source": "Hacker News",
-        "title": "Ask HN: Is learning a waste of time?",
-        "summary": "score: 558, comments: 487",
-        "link": "https://news.ycombinator.com/item?id=50797973",
-        "score": 558
+        "title": "Nano Banana 3",
+        "summary": "score: 770, comments: 377",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "score": 770
       },
       {
         "source": "Hacker News",
-        "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-        "summary": "score: 548, comments: 121",
-        "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-        "score": 548
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "summary": "score: 600, comments: 452",
+        "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "score": 600
       },
       {
         "source": "Hacker News",
-        "title": "Critical Vulnerability Chain in TeamViewer Clients",
-        "summary": "score: 545, comments: 148",
-        "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-        "score": 545
+        "title": "The EU is sneaking Chat Control through the backdoor",
+        "summary": "score: 592, comments: 262",
+        "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+        "score": 592
       },
       {
         "source": "Hacker News",
-        "title": "They are vibecoding in the field",
-        "summary": "score: 519, comments: 292",
-        "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-        "score": 519
+        "title": "Ask HN: I'm burned out",
+        "summary": "score: 574, comments: 305",
+        "link": "https://news.ycombinator.com/item?id=50808749",
+        "score": 574
       },
       {
         "source": "Hacker News",
-        "title": "Small acts of kindness matter more than you think (2023)",
-        "summary": "score: 340, comments: 201",
-        "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-        "score": 340
+        "title": "State of AI, 2026",
+        "summary": "score: 267, comments: 105",
+        "link": "https://openrouter.ai/state-of-ai/2026",
+        "score": 267
       },
       {
         "source": "Hacker News",
-        "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-        "summary": "score: 334, comments: 100",
-        "link": "https://cohere.com/blog/transcribe-2",
-        "score": 334
+        "title": "Vega",
+        "summary": "score: 242, comments: 52",
+        "link": "https://www.nianticspatial.com/blog/vega",
+        "score": 242
       },
       {
         "source": "Hacker News",
-        "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-        "summary": "score: 285, comments: 65",
-        "link": "https://defyallchallenges.com/",
-        "score": 285
+        "title": "After the Lead Detonation in Iowa",
+        "summary": "score: 228, comments: 118",
+        "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+        "score": 228
       }
     ],
     "crypto_trending": [
       {
         "source": "CoinGecko Trending",
-        "title": "ZetaChain (ZETA)",
-        "summary": "market cap rank: 181",
-        "link": "https://www.coingecko.com/en/coins/zetachain"
+        "title": "Official Trump (TRUMP)",
+        "summary": "market cap rank: 132",
+        "link": "https://www.coingecko.com/en/coins/official-trump"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Starknet (STRK)",
-        "summary": "market cap rank: 99",
-        "link": "https://www.coingecko.com/en/coins/starknet"
+        "title": "Solana (SOL)",
+        "summary": "market cap rank: 7",
+        "link": "https://www.coingecko.com/en/coins/solana"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Zcash (ZEC)",
-        "summary": "market cap rank: 11",
-        "link": "https://www.coingecko.com/en/coins/zcash"
-      },
-      {
-        "source": "CoinGecko Trending",
-        "title": "Quantus (QTC)",
-        "summary": "market cap rank: 877",
-        "link": "https://www.coingecko.com/en/coins/quantus"
+        "title": "Pudgy Penguins (PENGU)",
+        "summary": "market cap rank: 137",
+        "link": "https://www.coingecko.com/en/coins/pudgy-penguins"
       },
       {
         "source": "CoinGecko Trending",
@@ -270,15 +264,21 @@
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Algorand (ALGO)",
-        "summary": "market cap rank: 64",
-        "link": "https://www.coingecko.com/en/coins/algorand"
+        "title": "Starknet (STRK)",
+        "summary": "market cap rank: 102",
+        "link": "https://www.coingecko.com/en/coins/starknet"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Pudgy Penguins (PENGU)",
-        "summary": "market cap rank: 139",
-        "link": "https://www.coingecko.com/en/coins/pudgy-penguins"
+        "title": "Hyperliquid (HYPE)",
+        "summary": "market cap rank: 10",
+        "link": "https://www.coingecko.com/en/coins/hyperliquid"
+      },
+      {
+        "source": "CoinGecko Trending",
+        "title": "Ethereum (ETH)",
+        "summary": "market cap rank: 2",
+        "link": "https://www.coingecko.com/en/coins/ethereum"
       }
     ]
   },
@@ -286,6 +286,6 @@
     "prediction_markets_to_watch": [],
     "market_questions_to_create": [],
     "investment_theses": [],
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chopf1DAkuWexxSpFJZ96, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqA43SibVtukpBghaDbd, path: /v1/messages, type: invalid_request_error)"
   }
 }
