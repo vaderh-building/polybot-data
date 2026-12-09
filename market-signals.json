@@ -1,76 +1,111 @@
 {
-  "generated_at_utc": "2026-12-08T23:51:34.589359+00:00",
+  "generated_at_utc": "2026-12-09T18:35:52.682065+00:00",
   "live_signals": {
     "english_news": [
       {
         "source": "CNBC Top News",
-        "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-        "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-        "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-        "published": "Mon, 07 Dec 2026 20:42:19 GMT"
+        "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+        "summary": "As Jensen Huang grew Nvidia into the world's most valuable company, the chipmaker's corporate controls never matured.",
+        "link": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+        "published": "Wed, 09 Dec 2026 18:00:35 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Congress scrambles to avoid government shutdown looming days away",
-        "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
-        "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-        "published": "Tue, 08 Dec 2026 23:16:52 GMT"
+        "title": "House, Senate tee up dueling proposals to avert government shutdown",
+        "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
+        "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+        "published": "Wed, 09 Dec 2026 17:55:15 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-        "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-        "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-        "published": "Tue, 08 Dec 2026 22:38:45 GMT"
+        "title": "November home sales plunge nearly 15%, even as prices finally fall",
+        "summary": "Existing home sales dropped sharply in November, as mortgage rates remained elevated and supply stayed lower. Prices, however, finally started to drop.",
+        "link": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
+        "published": "Wed, 09 Dec 2026 15:58:44 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Peterson: Why this could be the last boring Fed meeting",
-        "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
-        "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-        "published": "Tue, 08 Dec 2026 16:05:05 GMT"
+        "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
+        "summary": "Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.",
+        "link": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
+        "published": "Wed, 09 Dec 2026 17:22:45 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-        "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
-        "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-        "published": "Tue, 08 Dec 2026 19:52:12 GMT"
+        "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+        "summary": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks.",
+        "link": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+        "published": "Wed, 09 Dec 2026 18:33:24 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-        "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
-        "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-        "published": "Tue, 08 Dec 2026 23:26:02 GMT"
+        "title": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
+        "summary": "Broadcom's earnings report comes as AI buildout concerns continue to spark an extended selloff.",
+        "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+        "published": "Wed, 09 Dec 2026 17:10:11 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Lululemon says it will exit footwear category, reports declining sales",
-        "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-        "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-        "published": "Tue, 08 Dec 2026 23:19:51 GMT"
+        "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+        "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
+        "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+        "published": "Wed, 09 Dec 2026 14:24:02 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
-        "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
-        "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-        "published": "Tue, 08 Dec 2026 23:24:53 GMT"
+        "title": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
+        "summary": "Baseball agent Scott Boras told CNBC Sport the economic realities of MLB should lead to a league where the best players gravitate to the big-market teams.",
+        "link": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+        "published": "Wed, 09 Dec 2026 18:22:10 GMT"
       },
       {
         "source": "BBC World",
-        "title": "World on borrowed time with AI safety, Microsoft warns",
-        "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-        "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 08 Dec 2026 17:47:05 GMT"
+        "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+        "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+        "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 09 Dec 2026 15:39:22 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Far right takes power in German state for first time since World War Two",
-        "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-        "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 08 Dec 2026 16:56:50 GMT"
+        "title": "Iran in public shutdown over flu outbreak and gas shortages",
+        "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+        "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 09 Dec 2026 12:49:43 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+        "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+        "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 09 Dec 2026 15:45:58 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+        "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+        "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 09 Dec 2026 13:08:04 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Elephant grave offers rare glimpse into life of early humans",
+        "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+        "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 09 Dec 2026 16:15:16 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+        "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+        "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 09 Dec 2026 10:33:42 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "TikTok first company to be fined under Australia's social media ban",
+        "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+        "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 09 Dec 2026 11:01:36 GMT"
       },
       {
         "source": "BBC World",
@@ -80,181 +115,134 @@
         "published": "Tue, 08 Dec 2026 18:58:15 GMT"
       },
       {
-        "source": "BBC World",
-        "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-        "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
-        "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 08 Dec 2026 19:15:56 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-        "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-        "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 08 Dec 2026 17:18:43 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-        "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
-        "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 08 Dec 2026 15:16:32 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-        "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-        "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 08 Dec 2026 19:31:06 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "North Koreans told to use app to donate for warships",
-        "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-        "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 08 Dec 2026 04:19:33 GMT"
+        "source": "CoinDesk",
+        "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
+        "summary": "",
+        "link": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board",
+        "published": "Wed, 09 Dec 2026 17:23:14 +0000"
       },
       {
         "source": "CoinDesk",
-        "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+        "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
         "summary": "",
-        "link": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
-        "published": "Tue, 08 Dec 2026 23:40:16 +0000"
+        "link": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
+        "published": "Wed, 09 Dec 2026 17:14:15 +0000"
       },
       {
         "source": "CoinDesk",
-        "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+        "title": "How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach",
         "summary": "",
-        "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-        "published": "Tue, 08 Dec 2026 22:50:56 +0000"
+        "link": "https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach",
+        "published": "Wed, 09 Dec 2026 17:09:04 +0000"
       },
       {
         "source": "CoinDesk",
-        "title": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
+        "title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
         "summary": "",
-        "link": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
-        "published": "Tue, 08 Dec 2026 18:29:00 +0000"
+        "link": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
+        "published": "Wed, 09 Dec 2026 17:01:14 +0000"
       },
       {
         "source": "CoinDesk",
-        "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
+        "title": "Crypto Long & Short: Crypto had a head start on last week’s security scare",
         "summary": "",
-        "link": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
-        "published": "Tue, 08 Dec 2026 17:07:13 +0000"
+        "link": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
+        "published": "Wed, 09 Dec 2026 16:34:25 +0000"
       },
       {
         "source": "CoinDesk",
-        "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
+        "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
         "summary": "",
-        "link": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
-        "published": "Tue, 08 Dec 2026 16:30:22 +0000"
+        "link": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
+        "published": "Wed, 09 Dec 2026 13:13:39 +0000"
       },
       {
         "source": "CoinDesk",
-        "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
+        "title": "Live updates: Bitcoin climbs above $50,000 ahead of Fed rate hike",
         "summary": "",
-        "link": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
-        "published": "Tue, 08 Dec 2026 15:52:56 +0000"
+        "link": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+        "published": "Wed, 09 Dec 2026 13:02:02 +0000"
       },
       {
         "source": "CoinDesk",
-        "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
+        "title": "The Economist asks if bitcoin is dead. Its record says otherwise",
         "summary": "",
-        "link": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027",
-        "published": "Tue, 08 Dec 2026 15:30:25 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
-        "summary": "",
-        "link": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
-        "published": "Tue, 08 Dec 2026 14:21:33 +0000"
+        "link": "https://www.coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise",
+        "published": "Wed, 09 Dec 2026 12:25:59 +0000"
       },
       {
         "source": "Cointelegraph",
-        "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"GameStop empties Bitcoin holdings less than 18 months after first buy\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BYZMHB4FCTH4X4ZJBGEX15/hi-how-to-buy-bitcoin-gamestop.jpg\" /></p><p>GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.</p>",
-        "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 08 Dec 2026 23:35:03 +0000"
+        "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Prediction markets, digital dollar face new curbs in Senate defense bill\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DW2QM7XH5YRERQDCZGFFHH/top-10-congresspeople-involved-in-crypto-cbdc-2.png\" /></p><p>The US legislation would restrict insider trading by military and intelligence personnel, extend the CBDC ban to 2031 and set quantum security deadlines.</p>",
+        "link": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Wed, 09 Dec 2026 18:21:30 +0000"
       }
     ],
     "chinese_news": [],
     "hacker_news": [
       {
         "source": "Hacker News",
-        "title": "Tell HN: Ten years ago I asked HN for help",
-        "summary": "score: 1399, comments: 236",
-        "link": "https://news.ycombinator.com/item?id=50805617",
-        "score": 1399
-      },
-      {
-        "source": "Hacker News",
         "title": "Nano Banana 3",
-        "summary": "score: 770, comments: 377",
+        "summary": "score: 1252, comments: 574",
         "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-        "score": 770
+        "score": 1252
       },
       {
         "source": "Hacker News",
         "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-        "summary": "score: 600, comments: 452",
+        "summary": "score: 1037, comments: 660",
         "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-        "score": 600
+        "score": 1037
       },
       {
         "source": "Hacker News",
-        "title": "The EU is sneaking Chat Control through the backdoor",
-        "summary": "score: 592, comments: 262",
-        "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-        "score": 592
+        "title": "Anneal – Formal verification for Rust programs in Lean 4",
+        "summary": "score: 669, comments: 196",
+        "link": "https://github.com/google/anneal",
+        "score": 669
       },
       {
         "source": "Hacker News",
-        "title": "Ask HN: I'm burned out",
-        "summary": "score: 574, comments: 305",
-        "link": "https://news.ycombinator.com/item?id=50808749",
-        "score": 574
+        "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+        "summary": "score: 413, comments: 194",
+        "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+        "score": 413
       },
       {
         "source": "Hacker News",
-        "title": "State of AI, 2026",
-        "summary": "score: 267, comments: 105",
-        "link": "https://openrouter.ai/state-of-ai/2026",
-        "score": 267
+        "title": "Theta. The first foundation model of neural networks",
+        "summary": "score: 298, comments: 115",
+        "link": "https://weightspacelabs.ai/theta/",
+        "score": 298
       },
       {
         "source": "Hacker News",
-        "title": "Vega",
-        "summary": "score: 242, comments: 52",
-        "link": "https://www.nianticspatial.com/blog/vega",
-        "score": 242
+        "title": "The 10 Levels of Shader Math",
+        "summary": "score: 292, comments: 64",
+        "link": "https://fragcoord.xyz/t/tf1bv2g5",
+        "score": 292
       },
       {
         "source": "Hacker News",
-        "title": "After the Lead Detonation in Iowa",
-        "summary": "score: 228, comments: 118",
-        "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-        "score": 228
+        "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+        "summary": "score: 158, comments: 94",
+        "link": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+        "score": 158
+      },
+      {
+        "source": "Hacker News",
+        "title": "Anthropic tries to block Claude from being used to crack security systems",
+        "summary": "score: 81, comments: 57",
+        "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+        "score": 81
       }
     ],
     "crypto_trending": [
       {
         "source": "CoinGecko Trending",
-        "title": "Official Trump (TRUMP)",
-        "summary": "market cap rank: 132",
-        "link": "https://www.coingecko.com/en/coins/official-trump"
-      },
-      {
-        "source": "CoinGecko Trending",
-        "title": "Solana (SOL)",
-        "summary": "market cap rank: 7",
-        "link": "https://www.coingecko.com/en/coins/solana"
-      },
-      {
-        "source": "CoinGecko Trending",
-        "title": "Pudgy Penguins (PENGU)",
-        "summary": "market cap rank: 137",
-        "link": "https://www.coingecko.com/en/coins/pudgy-penguins"
+        "title": "Lil' Shrub (SHRUB)",
+        "summary": "market cap rank: 871",
+        "link": "https://www.coingecko.com/en/coins/lil-shrub"
       },
       {
         "source": "CoinGecko Trending",
@@ -264,21 +252,33 @@
       },
       {
         "source": "CoinGecko Trending",
+        "title": "IoTeX (IOTX)",
+        "summary": "market cap rank: 425",
+        "link": "https://www.coingecko.com/en/coins/iotex"
+      },
+      {
+        "source": "CoinGecko Trending",
+        "title": "NEAR Protocol (NEAR)",
+        "summary": "market cap rank: 23",
+        "link": "https://www.coingecko.com/en/coins/near"
+      },
+      {
+        "source": "CoinGecko Trending",
         "title": "Starknet (STRK)",
-        "summary": "market cap rank: 102",
+        "summary": "market cap rank: 107",
         "link": "https://www.coingecko.com/en/coins/starknet"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Hyperliquid (HYPE)",
-        "summary": "market cap rank: 10",
-        "link": "https://www.coingecko.com/en/coins/hyperliquid"
+        "title": "Solana (SOL)",
+        "summary": "market cap rank: 7",
+        "link": "https://www.coingecko.com/en/coins/solana"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Ethereum (ETH)",
-        "summary": "market cap rank: 2",
-        "link": "https://www.coingecko.com/en/coins/ethereum"
+        "title": "Saturn (STRN)",
+        "summary": "market cap rank: 771",
+        "link": "https://www.coingecko.com/en/coins/saturn"
       }
     ]
   },
@@ -286,6 +286,6 @@
     "prediction_markets_to_watch": [],
     "market_questions_to_create": [],
     "investment_theses": [],
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqA43SibVtukpBghaDbd, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChrdnfhccxevdiBjChazB, path: /v1/messages, type: invalid_request_error)"
   }
 }
