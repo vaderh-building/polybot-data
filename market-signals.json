@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T00:03:44.974110+00:00",
+  "generated_at_utc": "2026-12-18T10:53:27.902556+00:00",
   "live_signals": {
     "english_news": [
       {
@@ -11,31 +11,24 @@
       },
       {
         "source": "CNBC Top News",
-        "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-        "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-        "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-        "published": "Thu, 17 Dec 2026 23:21:06 GMT"
+        "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+        "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+        "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+        "published": "Fri, 18 Dec 2026 10:20:37 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-        "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-        "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-        "published": "Fri, 18 Dec 2026 00:00:10 GMT"
+        "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+        "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
+        "link": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+        "published": "Fri, 18 Dec 2026 10:34:01 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-        "summary": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
-        "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-        "published": "Thu, 17 Dec 2026 23:15:12 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-        "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-        "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-        "published": "Thu, 17 Dec 2026 21:33:21 GMT"
+        "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+        "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+        "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+        "published": "Thu, 17 Dec 2026 22:15:31 GMT"
       },
       {
         "source": "CNBC Top News",
@@ -46,73 +39,101 @@
       },
       {
         "source": "CNBC Top News",
-        "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-        "summary": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
-        "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-        "published": "Thu, 17 Dec 2026 20:56:22 GMT"
+        "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+        "summary": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
+        "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+        "published": "Thu, 17 Dec 2026 20:54:19 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-        "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
-        "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-        "published": "Thu, 17 Dec 2026 08:56:23 GMT"
+        "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+        "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+        "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+        "published": "Thu, 17 Dec 2026 21:33:21 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+        "summary": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
+        "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+        "published": "Thu, 17 Dec 2026 23:15:12 GMT"
       },
       {
         "source": "BBC World",
-        "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
         "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
         "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 17 Dec 2026 23:57:19 GMT"
+        "published": "Fri, 18 Dec 2026 10:44:25 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-        "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-        "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 17 Dec 2026 11:20:14 GMT"
+        "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+        "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+        "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 18 Dec 2026 08:22:27 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-        "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-        "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 17 Dec 2026 15:55:52 GMT"
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+        "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 18 Dec 2026 09:30:56 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Five countries first to receive cash from UN loss and damage climate fund",
-        "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-        "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 17 Dec 2026 16:38:34 GMT"
+        "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+        "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+        "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 18 Dec 2026 03:13:59 GMT"
       },
       {
         "source": "BBC World",
-        "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-        "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-        "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 17 Dec 2026 23:22:33 GMT"
+        "title": "We have never seen this many cyber-attacks. This is why they're happening",
+        "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 18 Dec 2026 00:32:48 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-        "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-        "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 17 Dec 2026 22:13:02 GMT"
+        "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+        "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+        "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 18 Dec 2026 07:48:21 GMT"
       },
       {
         "source": "BBC World",
-        "title": "At least 13 killed by mudslide in Peruvian Andes",
-        "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-        "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 17 Dec 2026 20:51:07 GMT"
+        "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+        "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+        "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 18 Dec 2026 07:06:04 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Sicily to offer €500 a month to stop young people leaving",
-        "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-        "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 17 Dec 2026 15:54:00 GMT"
+        "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+        "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+        "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 18 Dec 2026 07:05:36 GMT"
+      },
+      {
+        "source": "CoinDesk",
+        "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
+        "summary": "",
+        "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+        "published": "Fri, 18 Dec 2026 10:37:46 +0000"
+      },
+      {
+        "source": "CoinDesk",
+        "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+        "summary": "",
+        "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+        "published": "Fri, 18 Dec 2026 07:52:10 +0000"
+      },
+      {
+        "source": "CoinDesk",
+        "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+        "summary": "",
+        "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+        "published": "Fri, 18 Dec 2026 05:30:56 +0000"
       },
       {
         "source": "CoinDesk",
@@ -150,32 +171,11 @@
         "published": "Thu, 17 Dec 2026 16:09:17 +0000"
       },
       {
-        "source": "CoinDesk",
-        "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-        "summary": "",
-        "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-        "published": "Thu, 17 Dec 2026 13:00:00 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Bitcoin's scariest signal is here and it has a bullish history",
-        "summary": "",
-        "link": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
-        "published": "Thu, 17 Dec 2026 12:22:17 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
-        "summary": "",
-        "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-        "published": "Thu, 17 Dec 2026 11:06:15 +0000"
-      },
-      {
         "source": "Cointelegraph",
-        "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png\" /></p><p>North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.</p>",
-        "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Thu, 17 Dec 2026 22:02:28 +0000"
+        "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg\" /></p><p>The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.</p>",
+        "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 18 Dec 2026 09:54:19 +0000"
       }
     ],
     "chinese_news": [],
@@ -183,58 +183,58 @@
       {
         "source": "Hacker News",
         "title": "Internet Friends",
-        "summary": "score: 1646, comments: 330",
+        "summary": "score: 2916, comments: 593",
         "link": "https://xkcd.com/3338/",
-        "score": 1646
+        "score": 2916
       },
       {
         "source": "Hacker News",
         "title": "Bill C-22's passage is a generational mistake",
-        "summary": "score: 1202, comments: 340",
+        "summary": "score: 1508, comments: 422",
         "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-        "score": 1202
+        "score": 1508
       },
       {
         "source": "Hacker News",
         "title": "Mistral 5 Nano and Flash",
-        "summary": "score: 854, comments: 231",
+        "summary": "score: 1395, comments: 349",
         "link": "https://mistral.ai/news/mistral-5/",
-        "score": 854
+        "score": 1395
       },
       {
         "source": "Hacker News",
         "title": "Goodbye Electron: Native desktop and web on Rune",
-        "summary": "score: 772, comments: 444",
+        "summary": "score: 943, comments: 549",
         "link": "https://opencode.ai/changelog/v2.6.0",
-        "score": 772
+        "score": 943
       },
       {
         "source": "Hacker News",
-        "title": "Claude Conjectures",
-        "summary": "score: 442, comments: 253",
-        "link": "https://www.anthropic.com/conjectures",
-        "score": 442
+        "title": "The Hacker News community in your city",
+        "summary": "score: 416, comments: 132",
+        "link": "https://meet.hn",
+        "score": 416
       },
       {
         "source": "Hacker News",
-        "title": "Unshredding the Epstein Files",
-        "summary": "score: 348, comments: 109",
-        "link": "https://thijs.net/posts/epstein-files-unshredded",
-        "score": 348
+        "title": "Keycloak authentication bypass/account takeover vulnerability",
+        "summary": "score: 384, comments: 114",
+        "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+        "score": 384
       },
       {
         "source": "Hacker News",
-        "title": "Google Search now forcing login after 30 results",
-        "summary": "score: 325, comments: 189",
-        "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-        "score": 325
+        "title": "Magnolia, a free post-quantum CA operated in Europe",
+        "summary": "score: 371, comments: 47",
+        "link": "https://blog.magnolia-ca.eu/hello/",
+        "score": 371
       },
       {
         "source": "Hacker News",
-        "title": "1Password autofill leaked name, email and partial card numbers",
-        "summary": "score: 278, comments: 141",
-        "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-        "score": 278
+        "title": "Gmail \"Send as\" for third-party accounts is staying",
+        "summary": "score: 323, comments: 138",
+        "link": "https://support.google.com/mail/answer/17101213?hl=en",
+        "score": 323
       }
     ],
     "crypto_trending": [
@@ -247,38 +247,38 @@
       {
         "source": "CoinGecko Trending",
         "title": "NATIX Network (NATIX)",
-        "summary": "market cap rank: 811",
+        "summary": "market cap rank: 816",
         "link": "https://www.coingecko.com/en/coins/natix-network"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Venice Token (VVV)",
-        "summary": "market cap rank: 55",
-        "link": "https://www.coingecko.com/en/coins/venice-token"
+        "title": "Hyperliquid (HYPE)",
+        "summary": "market cap rank: 10",
+        "link": "https://www.coingecko.com/en/coins/hyperliquid"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Velo (VELO)",
-        "summary": "market cap rank: 623",
-        "link": "https://www.coingecko.com/en/coins/velo"
+        "title": "Zcash (ZEC)",
+        "summary": "market cap rank: 11",
+        "link": "https://www.coingecko.com/en/coins/zcash"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Starknet (STRK)",
-        "summary": "market cap rank: 111",
-        "link": "https://www.coingecko.com/en/coins/starknet"
+        "title": "World Liberty Financial (WLFI)",
+        "summary": "market cap rank: 151",
+        "link": "https://www.coingecko.com/en/coins/world-liberty-financial"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Kinetiq (KNTQ)",
-        "summary": "market cap rank: 301",
-        "link": "https://www.coingecko.com/en/coins/kinetiq"
+        "title": "Ethereum (ETH)",
+        "summary": "market cap rank: 2",
+        "link": "https://www.coingecko.com/en/coins/ethereum"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Aave (AAVE)",
-        "summary": "market cap rank: 53",
-        "link": "https://www.coingecko.com/en/coins/aave"
+        "title": "Lighter (LIT)",
+        "summary": "market cap rank: 83",
+        "link": "https://www.coingecko.com/en/coins/lighter"
       }
     ]
   },
@@ -286,6 +286,6 @@
     "prediction_markets_to_watch": [],
     "market_questions_to_create": [],
     "investment_theses": [],
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci8DG7zZdN6nLpr7dDZUw, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci94oiptH6Vrzx9euJe61, path: /v1/messages, type: invalid_request_error)"
   }
 }
