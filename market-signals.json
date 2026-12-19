@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T00:00:21.281105+00:00",
+  "generated_at_utc": "2026-12-19T10:25:12.040178+00:00",
   "live_signals": {
     "english_news": [
       {
@@ -11,17 +11,31 @@
       },
       {
         "source": "CNBC Top News",
-        "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-        "summary": "",
-        "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-        "published": "Fri, 18 Dec 2026 15:15:23 GMT"
+        "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+        "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+        "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+        "published": "Sat, 19 Dec 2026 06:00:01 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+        "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+        "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+        "published": "Sat, 19 Dec 2026 09:46:52 GMT"
       },
       {
         "source": "CNBC Top News",
         "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
         "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
         "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-        "published": "Fri, 18 Dec 2026 23:35:23 GMT"
+        "published": "Sat, 19 Dec 2026 04:28:46 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+        "summary": "",
+        "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+        "published": "Fri, 18 Dec 2026 15:15:23 GMT"
       },
       {
         "source": "CNBC Top News",
@@ -45,20 +59,6 @@
         "published": "Fri, 18 Dec 2026 17:11:02 GMT"
       },
       {
-        "source": "CNBC Top News",
-        "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-        "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-        "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-        "published": "Fri, 18 Dec 2026 19:58:58 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-        "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
-        "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-        "published": "Fri, 18 Dec 2026 19:25:48 GMT"
-      },
-      {
         "source": "BBC World",
         "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
         "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
@@ -67,17 +67,45 @@
       },
       {
         "source": "BBC World",
-        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-        "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-        "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 18 Dec 2026 23:17:49 GMT"
+        "title": "Chinese premiere of Dune: Part Three cancelled",
+        "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 19 Dec 2026 08:04:25 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "US says thousands of Somali refugees could be deported",
+        "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+        "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 19 Dec 2026 07:27:23 GMT"
       },
       {
         "source": "BBC World",
         "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
         "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
         "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 18 Dec 2026 21:45:15 GMT"
+        "published": "Sat, 19 Dec 2026 05:13:33 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+        "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+        "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 19 Dec 2026 00:33:50 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+        "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+        "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 19 Dec 2026 00:12:39 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+        "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+        "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 19 Dec 2026 04:47:47 GMT"
       },
       {
         "source": "BBC World",
@@ -85,34 +113,6 @@
         "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
         "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
         "published": "Fri, 18 Dec 2026 19:55:02 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-        "summary": "The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-        "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 18 Dec 2026 23:55:21 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-        "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-        "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 18 Dec 2026 21:18:24 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-        "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-        "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 18 Dec 2026 19:57:35 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "Justin Timberlake tells documentary he was abused as a toddler",
-        "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-        "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 18 Dec 2026 12:49:23 GMT"
       },
       {
         "source": "CoinDesk",
@@ -183,78 +183,90 @@
       {
         "source": "Hacker News",
         "title": "Anna's Archive Torrent Swarm Triage",
-        "summary": "score: 808, comments: 257",
+        "summary": "score: 1161, comments: 317",
         "link": "https://project-elyx.github.io/ATor/",
-        "score": 808
+        "score": 1161
       },
       {
         "source": "Hacker News",
         "title": "Gemini Helium",
-        "summary": "score: 577, comments: 469",
+        "summary": "score: 704, comments: 576",
         "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "score": 577
+        "score": 704
       },
       {
         "source": "Hacker News",
         "title": "Anthropic's Rattle Language",
-        "summary": "score: 540, comments: 338",
+        "summary": "score: 670, comments: 381",
         "link": "https://github.com/anthropics/rattle",
-        "score": 540
-      },
-      {
-        "source": "Hacker News",
-        "title": "GPT‑Live‑1.2 with full-duplex video",
-        "summary": "score: 376, comments: 164",
-        "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-        "score": 376
+        "score": 670
       },
       {
         "source": "Hacker News",
         "title": "Muse Glimmer 1.5",
-        "summary": "score: 222, comments: 69",
+        "summary": "score: 545, comments: 168",
         "link": "https://dev.meta.ai/models/muse-glimmer",
-        "score": 222
+        "score": 545
       },
       {
         "source": "Hacker News",
-        "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-        "summary": "score: 187, comments: 282",
-        "link": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
-        "score": 187
+        "title": "Expanding our safeguards on AI research",
+        "summary": "score: 526, comments: 554",
+        "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "score": 526
       },
       {
         "source": "Hacker News",
-        "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-        "summary": "score: 181, comments: 12",
-        "link": "https://github.com/emberian/swarmholler",
-        "score": 181
+        "title": "GTA VI Now Playable at 30 FPS on Linux",
+        "summary": "score: 435, comments: 386",
+        "link": "https://portwatch-vi.xyz/",
+        "score": 435
+      },
+      {
+        "source": "Hacker News",
+        "title": "New versions of CockroachDB are going to be closed source",
+        "summary": "score: 357, comments: 217",
+        "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+        "score": 357
       },
       {
         "source": "Hacker News",
         "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-        "summary": "score: 171, comments: 65",
+        "summary": "score: 306, comments: 94",
         "link": "https://github.com/V3sr/chonk.cpp",
-        "score": 171
+        "score": 306
       }
     ],
     "crypto_trending": [
       {
         "source": "CoinGecko Trending",
-        "title": "Extended (XTEN)",
-        "summary": "market cap rank: 355",
-        "link": "https://www.coingecko.com/en/coins/extended"
+        "title": "Bitcoin (BTC)",
+        "summary": "market cap rank: 1",
+        "link": "https://www.coingecko.com/en/coins/bitcoin"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "GALA (GALA)",
-        "summary": "market cap rank: 366",
-        "link": "https://www.coingecko.com/en/coins/gala"
+        "title": "Bittensor (TAO)",
+        "summary": "market cap rank: 40",
+        "link": "https://www.coingecko.com/en/coins/bittensor"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Monad (MON)",
-        "summary": "market cap rank: 129",
-        "link": "https://www.coingecko.com/en/coins/monad"
+        "title": "Pons (PONS)",
+        "summary": "market cap rank: 226",
+        "link": "https://www.coingecko.com/en/coins/pons"
+      },
+      {
+        "source": "CoinGecko Trending",
+        "title": "Ethereum (ETH)",
+        "summary": "market cap rank: 2",
+        "link": "https://www.coingecko.com/en/coins/ethereum"
+      },
+      {
+        "source": "CoinGecko Trending",
+        "title": "Pump.fun (PUMP)",
+        "summary": "market cap rank: 68",
+        "link": "https://www.coingecko.com/en/coins/pump-fun"
       },
       {
         "source": "CoinGecko Trending",
@@ -264,21 +276,9 @@
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Venice Token (VVV)",
-        "summary": "market cap rank: 54",
-        "link": "https://www.coingecko.com/en/coins/venice-token"
-      },
-      {
-        "source": "CoinGecko Trending",
-        "title": "XRP (XRP)",
-        "summary": "market cap rank: 6",
-        "link": "https://www.coingecko.com/en/coins/xrp"
-      },
-      {
-        "source": "CoinGecko Trending",
-        "title": "Aero (AERO)",
-        "summary": "market cap rank: 119",
-        "link": "https://www.coingecko.com/en/coins/aero"
+        "title": "Render (RENDER)",
+        "summary": "market cap rank: 88",
+        "link": "https://www.coingecko.com/en/coins/render"
       }
     ]
   },
@@ -286,6 +286,6 @@
     "prediction_markets_to_watch": [],
     "market_questions_to_create": [],
     "investment_theses": [],
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiA6p21yWYSpPstmwsbne, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAvTdNjKh35ahTjQ86GQ, path: /v1/messages, type: invalid_request_error)"
   }
 }
