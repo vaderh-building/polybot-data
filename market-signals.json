@@ -1,27 +1,48 @@
 {
-  "generated_at_utc": "2026-12-21T21:23:09.834083+00:00",
+  "generated_at_utc": "2026-12-22T12:20:14.283002+00:00",
   "live_signals": {
     "english_news": [
       {
         "source": "CNBC Top News",
-        "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-        "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
-        "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-        "published": "Mon, 21 Dec 2026 20:57:21 GMT"
+        "title": "Chip stocks fall after House passes bill tightening AI export controls",
+        "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+        "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+        "published": "Tue, 22 Dec 2026 11:09:38 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-        "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
-        "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-        "published": "Mon, 21 Dec 2026 19:56:26 GMT"
+        "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+        "summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
+        "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+        "published": "Tue, 22 Dec 2026 12:00:01 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-        "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
-        "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-        "published": "Mon, 21 Dec 2026 20:09:14 GMT"
+        "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+        "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+        "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+        "published": "Tue, 22 Dec 2026 04:04:18 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+        "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation.",
+        "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+        "published": "Tue, 22 Dec 2026 09:23:27 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+        "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+        "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+        "published": "Tue, 22 Dec 2026 08:42:47 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Capital One to buy Cars.com for about $993 million",
+        "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+        "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+        "published": "Mon, 21 Dec 2026 21:05:55 GMT"
       },
       {
         "source": "CNBC Top News",
@@ -32,31 +53,24 @@
       },
       {
         "source": "CNBC Top News",
-        "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-        "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-        "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-        "published": "Mon, 21 Dec 2026 21:07:17 GMT"
+        "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+        "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
+        "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+        "published": "Mon, 21 Dec 2026 20:09:14 GMT"
       },
       {
-        "source": "CNBC Top News",
-        "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-        "summary": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
-        "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-        "published": "Mon, 21 Dec 2026 15:09:00 GMT"
+        "source": "BBC World",
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 11:42:30 GMT"
       },
       {
-        "source": "CNBC Top News",
-        "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-        "summary": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
-        "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-        "published": "Mon, 21 Dec 2026 14:37:49 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-        "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
-        "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-        "published": "Sun, 20 Dec 2026 18:18:29 GMT"
+        "source": "BBC World",
+        "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+        "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+        "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 06:00:17 GMT"
       },
       {
         "source": "BBC World",
@@ -67,10 +81,17 @@
       },
       {
         "source": "BBC World",
-        "title": "China vows measures against US laws to restrict AI chip exports",
-        "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-        "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 21 Dec 2026 15:54:41 GMT"
+        "title": "India bans foreigners from joining anti-government protests",
+        "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+        "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 07:46:08 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Singapore jails man who punched passenger for reclining seat on flight",
+        "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+        "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 09:11:43 GMT"
       },
       {
         "source": "BBC World",
@@ -81,38 +102,66 @@
       },
       {
         "source": "BBC World",
-        "title": "Two polar bears killed in Iceland after rare sighting in country",
-        "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-        "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 21 Dec 2026 18:58:37 GMT"
+        "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+        "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+        "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 11:40:09 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Four Seasons singer Frankie Valli dies aged 92",
-        "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-        "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 21 Dec 2026 13:26:08 GMT"
+        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+        "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 21 Dec 2026 22:44:35 GMT"
       },
       {
-        "source": "BBC World",
-        "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-        "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-        "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 21 Dec 2026 00:12:22 GMT"
+        "source": "CoinDesk",
+        "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+        "summary": "",
+        "link": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+        "published": "Tue, 22 Dec 2026 11:55:12 +0000"
       },
       {
-        "source": "BBC World",
-        "title": "Greenland's PM says plan made in case he was seized by US",
-        "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-        "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 21 Dec 2026 16:47:35 GMT"
+        "source": "CoinDesk",
+        "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+        "summary": "",
+        "link": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+        "published": "Tue, 22 Dec 2026 09:32:09 +0000"
       },
       {
-        "source": "BBC World",
-        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-        "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-        "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 21 Dec 2026 14:53:39 GMT"
+        "source": "CoinDesk",
+        "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+        "summary": "",
+        "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+        "published": "Tue, 22 Dec 2026 08:10:47 +0000"
+      },
+      {
+        "source": "CoinDesk",
+        "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+        "summary": "",
+        "link": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+        "published": "Tue, 22 Dec 2026 07:55:26 +0000"
+      },
+      {
+        "source": "CoinDesk",
+        "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
+        "summary": "",
+        "link": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+        "published": "Tue, 22 Dec 2026 06:27:57 +0000"
+      },
+      {
+        "source": "CoinDesk",
+        "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+        "summary": "",
+        "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+        "published": "Tue, 22 Dec 2026 05:28:05 +0000"
+      },
+      {
+        "source": "CoinDesk",
+        "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+        "summary": "",
+        "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+        "published": "Tue, 22 Dec 2026 05:21:53 +0000"
       },
       {
         "source": "CoinDesk",
@@ -122,119 +171,70 @@
         "published": "Mon, 21 Dec 2026 20:52:58 +0000"
       },
       {
-        "source": "CoinDesk",
-        "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-        "summary": "",
-        "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
-        "published": "Mon, 21 Dec 2026 20:34:32 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-        "summary": "",
-        "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
-        "published": "Mon, 21 Dec 2026 16:45:59 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-        "summary": "",
-        "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
-        "published": "Mon, 21 Dec 2026 13:59:30 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-        "summary": "",
-        "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
-        "published": "Mon, 21 Dec 2026 12:49:28 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
-        "summary": "",
-        "link": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
-        "published": "Mon, 21 Dec 2026 12:02:08 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
-        "summary": "",
-        "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
-        "published": "Mon, 21 Dec 2026 10:02:30 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-        "summary": "",
-        "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
-        "published": "Mon, 21 Dec 2026 09:18:10 +0000"
-      },
-      {
         "source": "Cointelegraph",
-        "title": "AI models cast doubt on agentic payments gaining traction in 2027",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"AI models cast doubt on agentic payments gaining traction in 2027\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg\" /></p><p>Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.</p>",
-        "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Mon, 21 Dec 2026 21:00:29 +0000"
+        "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Banks vs crypto: Who is more resilient to AI and quantum threats?\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4A5ARWYH7C24N91EZN6F03/hi-traditional-banks-are-headed-towards-failure.jpg\" /></p><p>Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.</p>",
+        "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 22 Dec 2026 12:01:57 +0000"
       }
     ],
     "chinese_news": [],
     "hacker_news": [
       {
         "source": "Hacker News",
+        "title": "\"I can't give you that tokenizer\"",
+        "summary": "score: 2278, comments: 653",
+        "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+        "score": 2278
+      },
+      {
+        "source": "Hacker News",
         "title": "Opus 5.6 and Sonnet 5.6",
-        "summary": "score: 577, comments: 499",
+        "summary": "score: 1205, comments: 1302",
         "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "score": 577
+        "score": 1205
       },
       {
         "source": "Hacker News",
-        "title": "Pi Roam",
-        "summary": "score: 529, comments: 155",
-        "link": "https://pi.dev/roam",
-        "score": 529
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+        "summary": "score: 814, comments: 219",
+        "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+        "score": 814
       },
       {
         "source": "Hacker News",
-        "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-        "summary": "score: 502, comments: 271",
-        "link": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-        "score": 502
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "summary": "score: 810, comments: 252",
+        "link": "https://commontraces.org/",
+        "score": 810
       },
       {
         "source": "Hacker News",
-        "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-        "summary": "score: 294, comments: 125",
-        "link": "https://openai.com/index/gpt-ada-physics/",
-        "score": 294
+        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+        "summary": "score: 783, comments: 355",
+        "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+        "score": 783
       },
       {
         "source": "Hacker News",
-        "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-        "summary": "score: 280, comments: 106",
-        "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-        "score": 280
+        "title": "Kimi K3.2 Flash",
+        "summary": "score: 682, comments: 132",
+        "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "score": 682
       },
       {
         "source": "Hacker News",
-        "title": "Google Antigravity on Android and iOS",
-        "summary": "score: 227, comments: 86",
-        "link": "https://antigravity.google/blog/antigravity-mobile/",
-        "score": 227
+        "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+        "summary": "score: 546, comments: 86",
+        "link": "https://news.ycombinator.com/item?id=51000903",
+        "score": 546
       },
       {
         "source": "Hacker News",
-        "title": "Darktable 5.8.0",
-        "summary": "score: 224, comments: 59",
-        "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-        "score": 224
-      },
-      {
-        "source": "Hacker News",
-        "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-        "summary": "score: 220, comments: 71",
-        "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-        "score": 220
+        "title": "I'm canceling my Anthropic Max subscription",
+        "summary": "score: 523, comments: 136",
+        "link": "https://news.ycombinator.com/item?id=51002983",
+        "score": 523
       }
     ],
     "crypto_trending": [
@@ -252,6 +252,12 @@
       },
       {
         "source": "CoinGecko Trending",
+        "title": "Artificial Superintelligence Alliance (FET)",
+        "summary": "market cap rank: 148",
+        "link": "https://www.coingecko.com/en/coins/artificial-superintelligence-alliance"
+      },
+      {
+        "source": "CoinGecko Trending",
         "title": "Solana (SOL)",
         "summary": "market cap rank: 7",
         "link": "https://www.coingecko.com/en/coins/solana"
@@ -259,26 +265,20 @@
       {
         "source": "CoinGecko Trending",
         "title": "Starknet (STRK)",
-        "summary": "market cap rank: 101",
+        "summary": "market cap rank: 104",
         "link": "https://www.coingecko.com/en/coins/starknet"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Zcash (ZEC)",
-        "summary": "market cap rank: 11",
-        "link": "https://www.coingecko.com/en/coins/zcash"
+        "title": "Sui (SUI)",
+        "summary": "market cap rank: 36",
+        "link": "https://www.coingecko.com/en/coins/sui"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Internet Computer (ICP)",
-        "summary": "market cap rank: 70",
-        "link": "https://www.coingecko.com/en/coins/internet-computer"
-      },
-      {
-        "source": "CoinGecko Trending",
-        "title": "Hyperliquid (HYPE)",
-        "summary": "market cap rank: 10",
-        "link": "https://www.coingecko.com/en/coins/hyperliquid"
+        "title": "XRP (XRP)",
+        "summary": "market cap rank: 6",
+        "link": "https://www.coingecko.com/en/coins/xrp"
       }
     ]
   },
@@ -286,6 +286,6 @@
     "prediction_markets_to_watch": [],
     "market_questions_to_create": [],
     "investment_theses": [],
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFaFY85YsL7c7DRuQXVb, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiGkfAVQbucQaTtGHQJZv, path: /v1/messages, type: invalid_request_error)"
   }
 }
