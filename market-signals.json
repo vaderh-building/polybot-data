@@ -1,118 +1,153 @@
 {
-  "generated_at_utc": "2026-12-22T12:20:14.283002+00:00",
+  "generated_at_utc": "2026-12-22T19:45:40.188626+00:00",
   "live_signals": {
     "english_news": [
       {
         "source": "CNBC Top News",
-        "title": "Chip stocks fall after House passes bill tightening AI export controls",
-        "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-        "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-        "published": "Tue, 22 Dec 2026 11:09:38 GMT"
+        "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+        "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&amp;P said.",
+        "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+        "published": "Tue, 22 Dec 2026 18:25:04 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-        "summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
-        "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-        "published": "Tue, 22 Dec 2026 12:00:01 GMT"
+        "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+        "summary": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.",
+        "link": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+        "published": "Tue, 22 Dec 2026 13:12:44 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-        "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
-        "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-        "published": "Tue, 22 Dec 2026 04:04:18 GMT"
+        "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+        "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
+        "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+        "published": "Tue, 22 Dec 2026 18:44:50 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+        "summary": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor.",
+        "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+        "published": "Tue, 22 Dec 2026 17:03:30 GMT"
       },
       {
         "source": "CNBC Top News",
         "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-        "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation.",
+        "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation.",
         "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-        "published": "Tue, 22 Dec 2026 09:23:27 GMT"
+        "published": "Tue, 22 Dec 2026 17:22:19 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-        "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-        "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-        "published": "Tue, 22 Dec 2026 08:42:47 GMT"
+        "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+        "summary": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
+        "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+        "published": "Tue, 22 Dec 2026 17:30:01 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Capital One to buy Cars.com for about $993 million",
-        "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-        "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-        "published": "Mon, 21 Dec 2026 21:05:55 GMT"
+        "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+        "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
+        "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+        "published": "Tue, 22 Dec 2026 18:49:03 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-        "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
-        "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-        "published": "Mon, 21 Dec 2026 21:04:44 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-        "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
-        "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-        "published": "Mon, 21 Dec 2026 20:09:14 GMT"
+        "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+        "summary": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
+        "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+        "published": "Tue, 22 Dec 2026 18:18:48 GMT"
       },
       {
         "source": "BBC World",
-        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-        "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+        "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+        "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+        "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 15:18:27 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Six members of Maradona's medical team guilty of contributing to his death",
+        "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+        "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 17:58:06 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+        "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 12:57:35 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "China and EU criticise US move to restrict AI chip exports",
+        "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
         "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 22 Dec 2026 11:42:30 GMT"
+        "published": "Tue, 22 Dec 2026 14:38:28 GMT"
       },
       {
         "source": "BBC World",
-        "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-        "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-        "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 22 Dec 2026 06:00:17 GMT"
+        "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+        "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+        "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 14:07:48 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-        "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-        "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 21 Dec 2026 18:35:49 GMT"
+        "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+        "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+        "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 16:41:08 GMT"
       },
       {
         "source": "BBC World",
-        "title": "India bans foreigners from joining anti-government protests",
-        "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-        "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 22 Dec 2026 07:46:08 GMT"
+        "title": "Houthis and Yemen government trade blame after strike kills 17",
+        "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+        "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 17:11:51 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Singapore jails man who punched passenger for reclining seat on flight",
-        "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-        "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 22 Dec 2026 09:11:43 GMT"
+        "title": "Iran blames US for deadly drone strike in Iraq",
+        "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+        "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 12:47:13 GMT"
       },
       {
-        "source": "BBC World",
-        "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-        "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-        "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 21 Dec 2026 17:59:27 GMT"
+        "source": "CoinDesk",
+        "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+        "summary": "",
+        "link": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+        "published": "Tue, 22 Dec 2026 16:39:20 +0000"
       },
       {
-        "source": "BBC World",
-        "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-        "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-        "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 22 Dec 2026 11:40:09 GMT"
+        "source": "CoinDesk",
+        "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+        "summary": "",
+        "link": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+        "published": "Tue, 22 Dec 2026 16:28:39 +0000"
       },
       {
-        "source": "BBC World",
-        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-        "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-        "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 21 Dec 2026 22:44:35 GMT"
+        "source": "CoinDesk",
+        "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+        "summary": "",
+        "link": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+        "published": "Tue, 22 Dec 2026 13:42:49 +0000"
+      },
+      {
+        "source": "CoinDesk",
+        "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+        "summary": "",
+        "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+        "published": "Tue, 22 Dec 2026 12:58:36 +0000"
+      },
+      {
+        "source": "CoinDesk",
+        "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+        "summary": "",
+        "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+        "published": "Tue, 22 Dec 2026 12:23:21 +0000"
       },
       {
         "source": "CoinDesk",
@@ -136,105 +171,70 @@
         "published": "Tue, 22 Dec 2026 08:10:47 +0000"
       },
       {
-        "source": "CoinDesk",
-        "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
-        "summary": "",
-        "link": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
-        "published": "Tue, 22 Dec 2026 07:55:26 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
-        "summary": "",
-        "link": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
-        "published": "Tue, 22 Dec 2026 06:27:57 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-        "summary": "",
-        "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
-        "published": "Tue, 22 Dec 2026 05:28:05 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-        "summary": "",
-        "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-        "published": "Tue, 22 Dec 2026 05:21:53 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-        "summary": "",
-        "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
-        "published": "Mon, 21 Dec 2026 20:52:58 +0000"
-      },
-      {
         "source": "Cointelegraph",
-        "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Banks vs crypto: Who is more resilient to AI and quantum threats?\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4A5ARWYH7C24N91EZN6F03/hi-traditional-banks-are-headed-towards-failure.jpg\" /></p><p>Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.</p>",
-        "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 22 Dec 2026 12:01:57 +0000"
+        "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"CoinDesk sale talk surfaces 3 years after Bullish takeover\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png\" /></p><p>The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.</p>",
+        "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 22 Dec 2026 19:22:24 +0000"
       }
     ],
     "chinese_news": [],
     "hacker_news": [
       {
         "source": "Hacker News",
-        "title": "\"I can't give you that tokenizer\"",
-        "summary": "score: 2278, comments: 653",
-        "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-        "score": 2278
-      },
-      {
-        "source": "Hacker News",
-        "title": "Opus 5.6 and Sonnet 5.6",
-        "summary": "score: 1205, comments: 1302",
-        "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "score": 1205
-      },
-      {
-        "source": "Hacker News",
         "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-        "summary": "score: 814, comments: 219",
+        "summary": "score: 1567, comments: 471",
         "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-        "score": 814
+        "score": 1567
       },
       {
         "source": "Hacker News",
-        "title": "Upload your agent logs to accelerate open-source LLM research",
-        "summary": "score: 810, comments: 252",
-        "link": "https://commontraces.org/",
-        "score": 810
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "summary": "score: 829, comments: 168",
+        "link": "https://mistral.ai/news/mistral-discovery/",
+        "score": 829
       },
       {
         "source": "Hacker News",
-        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-        "summary": "score: 783, comments: 355",
-        "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-        "score": 783
+        "title": "Linux on Apple Silicon M1-M6",
+        "summary": "score: 567, comments: 471",
+        "link": "https://aurorasilicon.org/",
+        "score": 567
       },
       {
         "source": "Hacker News",
-        "title": "Kimi K3.2 Flash",
-        "summary": "score: 682, comments: 132",
-        "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-        "score": 682
+        "title": "Claude Opus 5.6 requires data retention by default",
+        "summary": "score: 438, comments: 214",
+        "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+        "score": 438
       },
       {
         "source": "Hacker News",
-        "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-        "summary": "score: 546, comments: 86",
-        "link": "https://news.ycombinator.com/item?id=51000903",
-        "score": 546
+        "title": "Endometriosis: A cancer-like phenomenon",
+        "summary": "score: 402, comments: 116",
+        "link": "https://www.intechopen.com/chapters/1241764",
+        "score": 402
       },
       {
         "source": "Hacker News",
-        "title": "I'm canceling my Anthropic Max subscription",
-        "summary": "score: 523, comments: 136",
-        "link": "https://news.ycombinator.com/item?id=51002983",
-        "score": 523
+        "title": "Bosch launches official heat pump APIs for local and remote access",
+        "summary": "score: 385, comments: 204",
+        "link": "https://developer.bosch-homecomfortgroup.com/",
+        "score": 385
+      },
+      {
+        "source": "Hacker News",
+        "title": "Ask HN: Are you going to stop using Claude at work?",
+        "summary": "score: 198, comments: 158",
+        "link": "https://news.ycombinator.com/item?id=51010756",
+        "score": 198
+      },
+      {
+        "source": "Hacker News",
+        "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+        "summary": "score: 194, comments: 70",
+        "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
+        "score": 194
       }
     ],
     "crypto_trending": [
@@ -252,9 +252,15 @@
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Artificial Superintelligence Alliance (FET)",
-        "summary": "market cap rank: 148",
-        "link": "https://www.coingecko.com/en/coins/artificial-superintelligence-alliance"
+        "title": "Zcash (ZEC)",
+        "summary": "market cap rank: 11",
+        "link": "https://www.coingecko.com/en/coins/zcash"
+      },
+      {
+        "source": "CoinGecko Trending",
+        "title": "Venice Token (VVV)",
+        "summary": "market cap rank: 52",
+        "link": "https://www.coingecko.com/en/coins/venice-token"
       },
       {
         "source": "CoinGecko Trending",
@@ -264,21 +270,15 @@
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Starknet (STRK)",
-        "summary": "market cap rank: 104",
-        "link": "https://www.coingecko.com/en/coins/starknet"
+        "title": "Arbitrum (ARB)",
+        "summary": "market cap rank: 75",
+        "link": "https://www.coingecko.com/en/coins/arbitrum"
       },
       {
         "source": "CoinGecko Trending",
         "title": "Sui (SUI)",
         "summary": "market cap rank: 36",
         "link": "https://www.coingecko.com/en/coins/sui"
-      },
-      {
-        "source": "CoinGecko Trending",
-        "title": "XRP (XRP)",
-        "summary": "market cap rank: 6",
-        "link": "https://www.coingecko.com/en/coins/xrp"
       }
     ]
   },
@@ -286,6 +286,6 @@
     "prediction_markets_to_watch": [],
     "market_questions_to_create": [],
     "investment_theses": [],
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiGkfAVQbucQaTtGHQJZv, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiHLdFUTAv79MsC5EQcWx, path: /v1/messages, type: invalid_request_error)"
   }
 }
