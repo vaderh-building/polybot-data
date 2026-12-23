@@ -1,13 +1,20 @@
 {
-  "generated_at_utc": "2026-12-22T19:45:40.188626+00:00",
+  "generated_at_utc": "2026-12-23T00:54:11.150733+00:00",
   "live_signals": {
     "english_news": [
       {
         "source": "CNBC Top News",
-        "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-        "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&amp;P said.",
-        "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-        "published": "Tue, 22 Dec 2026 18:25:04 GMT"
+        "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+        "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+        "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+        "published": "Tue, 22 Dec 2026 22:38:03 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+        "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+        "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+        "published": "Tue, 22 Dec 2026 21:20:44 GMT"
       },
       {
         "source": "CNBC Top News",
@@ -18,10 +25,10 @@
       },
       {
         "source": "CNBC Top News",
-        "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-        "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-        "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-        "published": "Tue, 22 Dec 2026 18:44:50 GMT"
+        "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+        "summary": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+        "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+        "published": "Tue, 22 Dec 2026 23:45:21 GMT"
       },
       {
         "source": "CNBC Top News",
@@ -32,24 +39,17 @@
       },
       {
         "source": "CNBC Top News",
+        "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+        "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+        "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+        "published": "Tue, 22 Dec 2026 23:56:51 GMT"
+      },
+      {
+        "source": "CNBC Top News",
         "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
         "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation.",
         "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
         "published": "Tue, 22 Dec 2026 17:22:19 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-        "summary": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
-        "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-        "published": "Tue, 22 Dec 2026 17:30:01 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-        "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
-        "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-        "published": "Tue, 22 Dec 2026 18:49:03 GMT"
       },
       {
         "source": "CNBC Top News",
@@ -60,10 +60,31 @@
       },
       {
         "source": "BBC World",
+        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+        "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+        "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 23:41:27 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "SpaceX makes historic double catch of Starship rocket",
+        "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+        "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 20:13:34 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "What we know about Ukraine's new ballistic missile",
+        "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+        "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 20:04:03 GMT"
+      },
+      {
+        "source": "BBC World",
         "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
         "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
         "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 22 Dec 2026 15:18:27 GMT"
+        "published": "Tue, 22 Dec 2026 21:32:03 GMT"
       },
       {
         "source": "BBC World",
@@ -74,13 +95,6 @@
       },
       {
         "source": "BBC World",
-        "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-        "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-        "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 22 Dec 2026 12:57:35 GMT"
-      },
-      {
-        "source": "BBC World",
         "title": "China and EU criticise US move to restrict AI chip exports",
         "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
         "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -88,31 +102,24 @@
       },
       {
         "source": "BBC World",
-        "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+        "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+        "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 22 Dec 2026 12:57:35 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
         "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
         "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 22 Dec 2026 14:07:48 GMT"
+        "published": "Tue, 22 Dec 2026 22:17:03 GMT"
       },
       {
-        "source": "BBC World",
-        "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-        "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-        "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 22 Dec 2026 16:41:08 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "Houthis and Yemen government trade blame after strike kills 17",
-        "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-        "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 22 Dec 2026 17:11:51 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "Iran blames US for deadly drone strike in Iraq",
-        "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-        "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 22 Dec 2026 12:47:13 GMT"
+        "source": "CoinDesk",
+        "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+        "summary": "",
+        "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+        "published": "Tue, 22 Dec 2026 22:04:29 +0000"
       },
       {
         "source": "CoinDesk",
@@ -137,7 +144,7 @@
       },
       {
         "source": "CoinDesk",
-        "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+        "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
         "summary": "",
         "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
         "published": "Tue, 22 Dec 2026 12:58:36 +0000"
@@ -164,85 +171,78 @@
         "published": "Tue, 22 Dec 2026 09:32:09 +0000"
       },
       {
-        "source": "CoinDesk",
-        "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
-        "summary": "",
-        "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
-        "published": "Tue, 22 Dec 2026 08:10:47 +0000"
-      },
-      {
         "source": "Cointelegraph",
-        "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"CoinDesk sale talk surfaces 3 years after Bullish takeover\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png\" /></p><p>The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.</p>",
-        "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 22 Dec 2026 19:22:24 +0000"
+        "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto exchange Paribu halts withdrawals after hot wallet incident\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg\" /></p><p>Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets. </p>",
+        "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Tue, 22 Dec 2026 23:02:28 +0000"
       }
     ],
     "chinese_news": [],
     "hacker_news": [
       {
         "source": "Hacker News",
-        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-        "summary": "score: 1567, comments: 471",
-        "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-        "score": 1567
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "summary": "score: 1269, comments: 256",
+        "link": "https://mistral.ai/news/mistral-discovery/",
+        "score": 1269
       },
       {
         "source": "Hacker News",
-        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-        "summary": "score: 829, comments: 168",
-        "link": "https://mistral.ai/news/mistral-discovery/",
-        "score": 829
+        "title": "Starship Caught",
+        "summary": "score: 934, comments: 526",
+        "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+        "score": 934
       },
       {
         "source": "Hacker News",
         "title": "Linux on Apple Silicon M1-M6",
-        "summary": "score: 567, comments: 471",
+        "summary": "score: 731, comments: 628",
         "link": "https://aurorasilicon.org/",
-        "score": 567
+        "score": 731
       },
       {
         "source": "Hacker News",
-        "title": "Claude Opus 5.6 requires data retention by default",
-        "summary": "score: 438, comments: 214",
-        "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-        "score": 438
+        "title": "Tell HN: Upvote interesting stories on /newest",
+        "summary": "score: 414, comments: 48",
+        "link": "https://news.ycombinator.com/item?id=51008888",
+        "score": 414
       },
       {
         "source": "Hacker News",
-        "title": "Endometriosis: A cancer-like phenomenon",
-        "summary": "score: 402, comments: 116",
-        "link": "https://www.intechopen.com/chapters/1241764",
-        "score": 402
+        "title": "I do not consent to be governed by AI corporations",
+        "summary": "score: 366, comments: 158",
+        "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+        "score": 366
       },
       {
         "source": "Hacker News",
-        "title": "Bosch launches official heat pump APIs for local and remote access",
-        "summary": "score: 385, comments: 204",
-        "link": "https://developer.bosch-homecomfortgroup.com/",
-        "score": 385
+        "title": "OpenRouter Introduces \"Verified ZDR\"",
+        "summary": "score: 324, comments: 139",
+        "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
+        "score": 324
       },
       {
         "source": "Hacker News",
-        "title": "Ask HN: Are you going to stop using Claude at work?",
-        "summary": "score: 198, comments: 158",
-        "link": "https://news.ycombinator.com/item?id=51010756",
-        "score": 198
+        "title": "The Blood programming language",
+        "summary": "score: 295, comments: 145",
+        "link": "https://github.com/anomalyco/blood",
+        "score": 295
       },
       {
         "source": "Hacker News",
-        "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-        "summary": "score: 194, comments: 70",
-        "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
-        "score": 194
+        "title": "New York governor vetoes threat to the open web",
+        "summary": "score: 264, comments: 57",
+        "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+        "score": 264
       }
     ],
     "crypto_trending": [
       {
         "source": "CoinGecko Trending",
-        "title": "Ondo (ONDO)",
-        "summary": "market cap rank: 73",
-        "link": "https://www.coingecko.com/en/coins/ondo"
+        "title": "Zcash (ZEC)",
+        "summary": "market cap rank: 11",
+        "link": "https://www.coingecko.com/en/coins/zcash"
       },
       {
         "source": "CoinGecko Trending",
@@ -252,33 +252,33 @@
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Zcash (ZEC)",
-        "summary": "market cap rank: 11",
-        "link": "https://www.coingecko.com/en/coins/zcash"
+        "title": "Ondo (ONDO)",
+        "summary": "market cap rank: 73",
+        "link": "https://www.coingecko.com/en/coins/ondo"
+      },
+      {
+        "source": "CoinGecko Trending",
+        "title": "Hyperliquid (HYPE)",
+        "summary": "market cap rank: 10",
+        "link": "https://www.coingecko.com/en/coins/hyperliquid"
+      },
+      {
+        "source": "CoinGecko Trending",
+        "title": "Starknet (STRK)",
+        "summary": "market cap rank: 100",
+        "link": "https://www.coingecko.com/en/coins/starknet"
+      },
+      {
+        "source": "CoinGecko Trending",
+        "title": "Ethereum (ETH)",
+        "summary": "market cap rank: 2",
+        "link": "https://www.coingecko.com/en/coins/ethereum"
       },
       {
         "source": "CoinGecko Trending",
         "title": "Venice Token (VVV)",
         "summary": "market cap rank: 52",
         "link": "https://www.coingecko.com/en/coins/venice-token"
-      },
-      {
-        "source": "CoinGecko Trending",
-        "title": "Solana (SOL)",
-        "summary": "market cap rank: 7",
-        "link": "https://www.coingecko.com/en/coins/solana"
-      },
-      {
-        "source": "CoinGecko Trending",
-        "title": "Arbitrum (ARB)",
-        "summary": "market cap rank: 75",
-        "link": "https://www.coingecko.com/en/coins/arbitrum"
-      },
-      {
-        "source": "CoinGecko Trending",
-        "title": "Sui (SUI)",
-        "summary": "market cap rank: 36",
-        "link": "https://www.coingecko.com/en/coins/sui"
       }
     ]
   },
@@ -286,6 +286,6 @@
     "prediction_markets_to_watch": [],
     "market_questions_to_create": [],
     "investment_theses": [],
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiHLdFUTAv79MsC5EQcWx, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiHk9mxmpPKHHsFgodKQx, path: /v1/messages, type: invalid_request_error)"
   }
 }
