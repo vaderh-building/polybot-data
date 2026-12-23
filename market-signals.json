@@ -1,83 +1,90 @@
 {
-  "generated_at_utc": "2026-12-23T11:56:51.301416+00:00",
+  "generated_at_utc": "2026-12-23T19:25:03.906603+00:00",
   "live_signals": {
     "english_news": [
+      {
+        "source": "CNBC Top News",
+        "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+        "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+        "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+        "published": "Wed, 23 Dec 2026 17:48:13 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+        "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+        "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+        "published": "Wed, 23 Dec 2026 18:50:01 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Republicans are losing faith in the economy under Trump, surveys show",
+        "summary": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+        "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+        "published": "Wed, 23 Dec 2026 15:03:18 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+        "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+        "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+        "published": "Wed, 23 Dec 2026 17:54:37 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+        "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+        "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+        "published": "Wed, 23 Dec 2026 18:14:15 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+        "summary": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
+        "link": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+        "published": "Wed, 23 Dec 2026 13:15:02 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+        "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+        "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+        "published": "Wed, 23 Dec 2026 16:40:33 GMT"
+      },
       {
         "source": "CNBC Top News",
         "title": "Trump leaves open whether he’ll sign AI chip export control bill",
         "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
         "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-        "published": "Tue, 22 Dec 2026 22:38:03 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-        "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-        "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-        "published": "Wed, 23 Dec 2026 08:46:15 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "Trump says 'no immediate plan' for new military action against Iran",
-        "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
-        "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-        "published": "Wed, 23 Dec 2026 03:11:07 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-        "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-        "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-        "published": "Wed, 23 Dec 2026 00:08:53 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-        "summary": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
-        "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-        "published": "Wed, 23 Dec 2026 09:44:20 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-        "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
-        "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-        "published": "Wed, 23 Dec 2026 04:45:19 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
-        "summary": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor.",
-        "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
-        "published": "Tue, 22 Dec 2026 17:03:30 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "Treasury yields are little changed ahead of PCE inflation data",
-        "summary": "Treasury yields were little changed, as investors look to inflation data that could shape expectations for further Federal Reserve interest rate hikes in 2027.",
-        "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-        "published": "Wed, 23 Dec 2026 10:06:04 GMT"
+        "published": "Wed, 23 Dec 2026 16:04:16 GMT"
       },
       {
         "source": "BBC World",
-        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-        "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-        "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "published": "Wed, 23 Dec 2026 10:54:54 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-        "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-        "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-        "published": "Wed, 23 Dec 2026 10:59:03 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
         "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
         "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-        "published": "Wed, 23 Dec 2026 10:15:38 GMT"
+        "published": "Wed, 23 Dec 2026 18:43:15 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+        "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+        "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 23 Dec 2026 16:02:19 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+        "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+        "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 23 Dec 2026 16:56:28 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+        "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+        "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 23 Dec 2026 12:36:17 GMT"
       },
       {
         "source": "BBC World",
@@ -88,10 +95,17 @@
       },
       {
         "source": "BBC World",
-        "title": "Dozens killed in second deadly mudslide in Peru in a week",
-        "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-        "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-        "published": "Wed, 23 Dec 2026 10:18:51 GMT"
+        "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+        "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+        "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 23 Dec 2026 16:54:36 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+        "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 23 Dec 2026 15:26:37 GMT"
       },
       {
         "source": "BBC World",
@@ -101,18 +115,18 @@
         "published": "Wed, 23 Dec 2026 11:09:01 GMT"
       },
       {
-        "source": "BBC World",
-        "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-        "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-        "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-        "published": "Wed, 23 Dec 2026 01:18:57 GMT"
+        "source": "CoinDesk",
+        "title": "Live updates: Bitcoin slips below $47,000 as inflation data points to more rate hikes",
+        "summary": "",
+        "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+        "published": "Wed, 23 Dec 2026 12:56:21 +0000"
       },
       {
-        "source": "BBC World",
-        "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-        "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-        "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-        "published": "Wed, 23 Dec 2026 08:04:26 GMT"
+        "source": "CoinDesk",
+        "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+        "summary": "",
+        "link": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+        "published": "Wed, 23 Dec 2026 12:09:01 +0000"
       },
       {
         "source": "CoinDesk",
@@ -157,104 +171,84 @@
         "published": "Tue, 22 Dec 2026 16:39:20 +0000"
       },
       {
-        "source": "CoinDesk",
-        "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-        "summary": "",
-        "link": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
-        "published": "Tue, 22 Dec 2026 16:28:39 +0000"
-      },
-      {
-        "source": "CoinDesk",
-        "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
-        "summary": "",
-        "link": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
-        "published": "Tue, 22 Dec 2026 13:42:49 +0000"
-      },
-      {
         "source": "Cointelegraph",
-        "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Paribu puts hot wallet theft at $13.6M as withdrawals resume\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH8YFKQQPS3K33E9T54K2P2/hand-coin-laptop-hack-crypto.jpg\" /></p><p>Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.</p>",
-        "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Wed, 23 Dec 2026 11:46:08 +0000"
+        "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto wallet tracker Cielo to shut down five months after trading bot acquisition\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJ1EAV9XZDRVHSKFM1785MA/frustrated-expression.png\" /></p><p>The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.</p>",
+        "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Wed, 23 Dec 2026 19:00:13 +0000"
       }
     ],
     "chinese_news": [],
     "hacker_news": [
       {
         "source": "Hacker News",
-        "title": "Tell HN: Upvote interesting stories on /newest",
-        "summary": "score: 900, comments: 103",
-        "link": "https://news.ycombinator.com/item?id=51008888",
-        "score": 900
+        "title": "Undocumented Hacker News Features",
+        "summary": "score: 429, comments: 135",
+        "link": "https://github.com/minimaxir/hacker-news-undocumented",
+        "score": 429
       },
       {
         "source": "Hacker News",
-        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-        "summary": "score: 579, comments: 63",
-        "link": "https://news.ycombinator.com/item?id=51016411",
-        "score": 579
-      },
-      {
-        "source": "Hacker News",
-        "title": "Verified ZDR",
-        "summary": "score: 493, comments: 216",
-        "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-        "score": 493
-      },
-      {
-        "source": "Hacker News",
-        "title": "Google got Gemini back to the frontier",
-        "summary": "score: 439, comments: 218",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-        "score": 439
-      },
-      {
-        "source": "Hacker News",
-        "title": "Tell HN: Claude Is Stopping My Everything",
-        "summary": "score: 364, comments: 140",
-        "link": "https://news.ycombinator.com/item?id=51019938",
-        "score": 364
-      },
-      {
-        "source": "Hacker News",
-        "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-        "summary": "score: 348, comments: 95",
-        "link": "https://mistral.ai/pricing/",
-        "score": 348
-      },
-      {
-        "source": "Hacker News",
-        "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-        "summary": "score: 220, comments: 19",
-        "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-        "score": 220
+        "title": "Shellvetica",
+        "summary": "score: 419, comments: 79",
+        "link": "https://eieio.games/shellvetica/",
+        "score": 419
       },
       {
         "source": "Hacker News",
         "title": "Moonshot Kimi 3.2 Flash",
-        "summary": "score: 206, comments: 52",
+        "summary": "score: 408, comments: 132",
         "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-        "score": 206
+        "score": 408
+      },
+      {
+        "source": "Hacker News",
+        "title": "Baldur's Gate II",
+        "summary": "score: 278, comments: 138",
+        "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+        "score": 278
+      },
+      {
+        "source": "Hacker News",
+        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "summary": "score: 249, comments: 70",
+        "link": "https://github.com/erfanzar/inferrex",
+        "score": 249
+      },
+      {
+        "source": "Hacker News",
+        "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+        "summary": "score: 176, comments: 149",
+        "link": "https://yle.fi/a/74-20263893",
+        "score": 176
+      },
+      {
+        "source": "Hacker News",
+        "title": "Beating optimized CUDA with ordinary Rust",
+        "summary": "score: 166, comments: 77",
+        "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+        "score": 166
+      },
+      {
+        "source": "Hacker News",
+        "title": "C Appreciation: Curl",
+        "summary": "score: 106, comments: 25",
+        "link": "https://aartaka.me/curl.html",
+        "score": 106
       }
     ],
     "crypto_trending": [
       {
         "source": "CoinGecko Trending",
+        "title": "Ondo (ONDO)",
+        "summary": "market cap rank: 70",
+        "link": "https://www.coingecko.com/en/coins/ondo"
+      },
+      {
+        "source": "CoinGecko Trending",
         "title": "Zcash (ZEC)",
         "summary": "market cap rank: 11",
         "link": "https://www.coingecko.com/en/coins/zcash"
-      },
-      {
-        "source": "CoinGecko Trending",
-        "title": "DIA (DIA)",
-        "summary": "market cap rank: 585",
-        "link": "https://www.coingecko.com/en/coins/dia"
-      },
-      {
-        "source": "CoinGecko Trending",
-        "title": "Ondo (ONDO)",
-        "summary": "market cap rank: 71",
-        "link": "https://www.coingecko.com/en/coins/ondo"
       },
       {
         "source": "CoinGecko Trending",
@@ -270,143 +264,149 @@
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Hyperliquid (HYPE)",
-        "summary": "market cap rank: 10",
-        "link": "https://www.coingecko.com/en/coins/hyperliquid"
+        "title": "Injective (INJ)",
+        "summary": "market cap rank: 97",
+        "link": "https://www.coingecko.com/en/coins/injective"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "World Liberty Financial (WLFI)",
-        "summary": "market cap rank: 146",
-        "link": "https://www.coingecko.com/en/coins/world-liberty-financial"
+        "title": "Ethena (ENA)",
+        "summary": "market cap rank: 43",
+        "link": "https://www.coingecko.com/en/coins/ethena"
+      },
+      {
+        "source": "CoinGecko Trending",
+        "title": "Solana (SOL)",
+        "summary": "market cap rank: 7",
+        "link": "https://www.coingecko.com/en/coins/solana"
       }
     ]
   },
   "analysis": {
     "prediction_markets_to_watch": [
       {
-        "market_title": "Will Trump sign AI chip export control bill by 2026-12-31?",
+        "market_title": "Will Bitcoin trade above $50,000 on or before 2026-12-31?",
         "venue": "Polymarket",
-        "why_now": "Trump's noncommittal \"we'll see\" on bipartisan chip export controls creates genuine uncertainty; market likely underprices de-risking from NVDA supply-chain fears.",
-        "signal_source": "CNBC Top News (Trump export control stance); Nvidia capex commentary signals chip demand resilience despite policy risk."
+        "why_now": "BTC trading $47-48K amid inflation/rate hike expectations; quantum concerns and 2027 four-year cycle stress test create binary barrier at $50K that splits bullish vs. cautious institutional sentiment.",
+        "signal_source": "CoinDesk: Bitcoin slips below $47K as inflation data points to more rate hikes; CNBC: Bitcoin's four-year cycle faces major test in 2027"
       },
       {
-        "market_title": "Will Bitcoin exceed $60,000 by 2026-12-31?",
-        "venue": "Polymarket",
-        "why_now": "Anthropic quantum-resilience research rallied BTC to $49K; hedge-fund fear of quantum attacks has inverted, reducing systematic downside tail risk.",
-        "signal_source": "CoinDesk (Anthropic Claude quantum review); CoinDesk (Bitcoin jumps to $48K on cryptography upgrade sentiment)."
-      },
-      {
-        "market_title": "Will the Fed cut rates in 2027 (at least one 25bp cut)?",
+        "market_title": "Will Nvidia stock close above $150 by 2026-09-30?",
         "venue": "Kalshi",
-        "why_now": "PCE inflation data imminent; Ukrainian debt crisis and geopolitical strain (Iran tensions, Russia ceasefire terms) could trigger demand shock pushing Fed toward easing.",
-        "signal_source": "CNBC (Treasury yields ahead of PCE; rate-hike expectations for 2027); IMF Ukraine debt warning signals macro uncertainty."
+        "why_now": "Altimeter's Gerstner re-entered NVDA after May selloff, signaling institutional floor; CoreWeave rebound suggests AI capex thesis stabilizing; market repricing demand elasticity for 2026H2.",
+        "signal_source": "CNBC: Altimeter's Gerstner got back into buying Nvidia and CoreWeave after stocks got 'too cheap to ignore'"
       },
       {
-        "market_title": "Will Ethereum's quantum-resistant staking upgrade activate before 2027-06-30?",
+        "market_title": "Will the Fed cut rates at least once more before 2026-12-31?",
+        "venue": "Kalshi",
+        "why_now": "Republican consumer confidence collapsing despite Trump administration; multiple inflation signals and rate hike chatter conflict with slowing economy narrative; binary rate-cut probability highly tradeable.",
+        "signal_source": "CNBC: Republicans are losing faith in the economy under Trump; CoinDesk: Bitcoin slips as inflation data points to more rate hikes"
+      },
+      {
+        "market_title": "Will Ethereum successfully implement post-quantum cryptography upgrade by 2027-06-30?",
         "venue": "Manifold",
-        "why_now": "CoinDesk reports Ethereum's quantum plan favors big stakers; Anthropic's quantum assessment triggers foundation interest in timeline acceleration.",
-        "signal_source": "CoinDesk (Ethereum quantum-computer survival plan); Anthropic quantum-defense audit narrative."
+        "why_now": "CoinDesk reported Ethereum devs backing PQ Orbit for post-quantum consensus; Claude's quantum threat assessment boosted BTC to $48K; institutional demand hinging on quantum-safety roadmap clarity.",
+        "signal_source": "CoinDesk: Ethereum's plan to survive quantum computers favors its biggest ETH stakers; Cointelegraph: Ethereum devs back PQ Orbit for post-quantum consensus upgrade"
       },
       {
-        "market_title": "Will NVDA stock close above $200 by 2026-12-31?",
+        "market_title": "Will Trump sign the bipartisan AI chip export control bill by 2026-08-31?",
         "venue": "Polymarket",
-        "why_now": "$70B capex spree cements NVDA as \"central bank of AI\"; geopolitical AI chip restrictions remain uncertain, creating binary optionality on supply-side moat.",
-        "signal_source": "CNBC (Nvidia $70B investment spree deepens AI reliance); Trump export-control ambiguity."
+        "why_now": "Trump publicly uncommitted ('we'll see') on advanced AI chip export controls to China; decision impacts Nvidia, AMD supply chain narratives and geopolitical tech decoupling momentum.",
+        "signal_source": "CNBC: Trump leaves open whether he'll sign AI chip export control bill"
       }
     ],
     "market_questions_to_create": [
       {
-        "question": "Will OpenAI release a new flagship model (GPT-5 or equivalent) before 2026-12-31?",
+        "question": "Will Bitcoin trade above $55,000 on or before 2027-05-05 (one year forward)?",
+        "deadline": "2027-05-05",
+        "resolution_source": "CoinMarketCap or CoinGecko daily closing price feed (UTC)",
+        "why_underpriced": "Four-year cycle narrative (CNBC) and quantum-safety upgrades (CoinDesk/Cointelegraph) create optionality that retail undervalues; institutional re-entry after Altimeter signal suggests floor-building above $50K.",
+        "trigger_signal": "Claude's positive quantum cryptography review spiked BTC to $48K; PQ Orbit Ethereum upgrade reduces quantum-threat FUD; Fed rate trajectory clarifies 2026H2"
+      },
+      {
+        "question": "Will Ethereum's ETH/BTC ratio exceed 0.10 by 2026-12-31?",
         "deadline": "2026-12-31",
-        "resolution_source": "Official OpenAI announcement or product launch on openai.com or mainstream financial media (Reuters, Bloomberg, CNBC).",
-        "why_underpriced": "OpenAI's \"wedding\" report signals humanization focus rather than raw capability race; market may underestimate release cadence given Anthropic (Claude) and Google (Gemini) competitive pressure.",
-        "trigger_signal": "Hacker News trending: Google Gemini back to frontier; Mistral Max-Tier launch; Claude stopping issues suggest OpenAI acceleration narrative lacking."
+        "resolution_source": "CoinMarketCap ETH/BTC ratio daily closing",
+        "why_underpriced": "Post-quantum upgrade roadmap (PQ Orbit backing) favors largest ETH stakers; Ethereum narrative isolated vs. Bitcoin's macro rate-hike sensitivity; ratio repricing lagging dev sentiment.",
+        "trigger_signal": "Ethereum PQ Orbit consensus endorsement; CoinDesk coverage of ETH quantum-defenses plan; BTC rate-hike sensitivity constraining macro tailwinds"
       },
       {
-        "question": "Will France's tokenized stock exchange hub (initiative to become live) by 2027-06-30?",
-        "deadline": "2027-06-30",
-        "resolution_source": "Official French regulatory or Euronext announcement; first live tokenized security trade on a Paris-listed venue.",
-        "why_underpriced": "Cointelegraph reports French working group targeting Paris as tokenized hub by 2030; market may front-run earlier regulatory greenlight (2027 vs 2030 narrative shift).",
-        "trigger_signal": "Cointelegraph (French tokenization hub 2030 goal); Circle $300M Variational bet signals institutional appetite for crypto-style equity trading infrastructure."
+        "question": "Will the Russell 2000 (small-cap US equities) close above 2,500 by 2026-12-31?",
+        "deadline": "2026-12-31",
+        "resolution_source": "Yahoo Finance or Bloomberg Russell 2000 daily close",
+        "why_underpriced": "Trump farm bill and energy rebates signal pro-domestic policy that benefits small caps; Republican consumer confidence collapse creates earnings risk offset; binary split between policy-driven bounce and macro headwinds.",
+        "trigger_signal": "Trump signs farm bill (ag/rural beneficiaries); energy rebate programs launching in multiple states; Republican confidence erosion creates valuation compression"
       },
       {
-        "question": "Will Bitcoin mining hardware (ASIC) production in China face new sanctions or restrictions by 2026-10-31?",
-        "deadline": "2026-10-31",
-        "resolution_source": "Official Chinese government decree or Ministry of Industry & Information Technology statement; or reportage from Reuters/Bloomberg confirming production curbs.",
-        "why_underpriced": "Cointelegraph reports China targeting Bitcoin mining rig production; asymmetric upside if enforcement accelerates, reducing global hashrate and bolstering decentralization narrative.",
-        "trigger_signal": "Cointelegraph (China takes swing at Bitcoin mining rig production); geopolitical tension (Ukraine, Iran) may drive China to tighten tech export/production controls."
-      },
-      {
-        "question": "Will Ukraine's debt restructuring agreement (IMF + bilateral terms) be finalized by 2026-09-30?",
+        "question": "Will Zcash outperform Bitcoin by >15% (cumulative return) by 2026-09-30?",
         "deadline": "2026-09-30",
-        "resolution_source": "IMF official press release on completed restructuring deal; or joint announcement from Ukraine, creditor nations, and IMF.",
-        "why_underpriced": "IMF warns Ukrainian debt unsustainable; Christmas ceasefire fragility creates binary: peace extension → restructuring odds rise; renewed conflict → delay. Market may underprice ceasefire-extension probabilities.",
-        "trigger_signal": "CNBC & BBC (IMF $1.6B approval, unsustainable debt warning); Russian holiday ceasefire creates 30–90 day window for diplomatic momentum."
+        "resolution_source": "CoinMarketCap daily close prices; (Zcash return - Bitcoin return) must exceed +15%",
+        "why_underpriced": "CoinDesk noted Zcash outperformed in latest bounce but narrative only half-told; quantum-privacy upgrade demand + institutional interest in privacy assets underestimated vs. Bitcoin macro cycle risk.",
+        "trigger_signal": "Zcash outperformed Bitcoin in recent bounce (CoinDesk); quantum-threat FUD increases privacy-asset demand; regulatory clarity on privacy coins in major jurisdictions"
       },
       {
-        "question": "Will the DXY (US Dollar Index) close below 95 by 2026-08-31?",
-        "deadline": "2026-08-31",
-        "resolution_source": "Federal Reserve H.10 release (Trade Weighted US Dollar Index); ICE DXY futures settlement price on 2026-08-31.",
-        "why_underpriced": "PCE inflation data and Fed rate-cut expectations for 2027; geopolitical demand shock (Ukraine debt crisis, Iran tensions) could weaken dollar if risk-off sentiment reverses into risk-on and demand-driven correction.",
-        "trigger_signal": "CNBC (PCE inflation ahead; 2027 rate-hike expectations being repriced); IMF Ukraine warning; Trump Iran hesitation (reduces defensive USD bid)."
+        "question": "Will the DXY (US Dollar Index) close below 100 by 2026-10-31?",
+        "deadline": "2026-10-31",
+        "resolution_source": "Federal Reserve or Bloomberg DXY daily close",
+        "why_underpriced": "Republican confidence collapse + Fed rate-cut expectations could weaken dollar; Trump's geopolitical posture (Iran, Ukraine, China) adds volatility; macro traders underpricing dollar bear case vs. crypto volatility pricing.",
+        "trigger_signal": "CNBC: Republican confidence falling; inflation data driving rate-hike chatter vs. slowing economy; Trump administration policy uncertainty on tariffs/spending"
       }
     ],
     "investment_theses": [
       {
-        "thesis": "Long BTC/long crypto volatility into Q3 2026 as quantum-resilience narrative inverts tail risk and geopolitical uncertainty (Iran, Ukraine) drives capital into uncorrelated hedges.",
-        "horizon": "60–120 days",
+        "thesis": "Bitcoin volatility compression in May 2026 is capitulation ahead of institutional re-entry; long BTC perps on 20-50% dip into 2026-Q3.",
+        "horizon": "60-120 days",
         "supporting_signals": [
-          "Anthropic Claude quantum-defense research rallied BTC to $49K, signaling investor relief on network security (CoinDesk).",
-          "CoinDesk reports traders hedging downside only to $35K on $10.6B options expiry, indicating elevated realized vol and convexity demand.",
-          "Geopolitical bifurcation: Trump's \"no immediate plan\" on Iran + Ukraine ceasefire fragility = macro uncertainty favoring BTC decorrelation."
+          "Altimeter's Gerstner re-entered NVDA/CoreWeave after May selloff citing valuation exhaustion; pattern replicates in macro risk-off periods",
+          "Anthropic Claude review of Bitcoin quantum defenses spiked price to $48K, suggesting institutional threshold for re-engagement is ~$47-50K support",
+          "Fed rate-hike narrative vs. Republican confidence collapse creates earnings recession fear; crypto uncorrelated upside on macro reset"
         ],
-        "counter_view": "Trump chip-export bill ambiguity could crimp AI-capex growth narrative (NVDA, broader tech), triggering risk-off rotation out of crypto into duration/bonds if Fed signals 2027 easing and demand softens.",
-        "expression": "Long BTC spot or Sep 2026 BTC calls (strikes 55K–60K); long VIX or crypto volatility products (if available); hedge with short SPY or long TLT if macro deteriorates."
+        "counter_view": "Inflation data persistence could force Fed to hold higher for longer; quantum-threat credibility remains disputed; Bitcoin 2027 four-year cycle stress may extend 2026 downside.",
+        "expression": "Long BTC perpetual futures (Binance, Bybit, dYdX) with stop at $44K; size 2-3x leverage; hedge with short SPY or long DXY 1x for correlation cushion"
       },
       {
-        "thesis": "NVDA remains a core long through 2026 as $70B capex commitment cements AI-infrastructure monopoly, but geopolitical chip-export risk demands hedging via long calls or collar strategies.",
-        "horizon": "90–180 days",
+        "thesis": "Nvidia and AI semiconductor demand re-pricing upward; Altimeter's re-entry signals institutional conviction that May selloff was algorithmic/liquidity event, not fundamental deterioration.",
+        "horizon": "90-180 days",
         "supporting_signals": [
-          "CNBC: NVDA $70B capex spree deepens AI companies' reliance; company dubbed \"central bank of AI.\"",
-          "Trump's \"we'll see\" on export controls is noncommittal, leaving tail-risk optionality: 50% scenario is bill dies (NVDA tailwind), 50% is signed (modest headwind but supply-chain resilience remains intact).",
-          "Ethereum quantum-resistant staking upgrade signals enterprise AI infrastructure investment appetite (CoinDesk), supporting NVDA TAM expansion."
+          "Altimeter explicitly re-entered NVDA and CoreWeave citing 'too cheap to ignore' valuation post-May; institutional capital re-deployment in AI infrastructure",
+          "Trump administration ambiguity on AI chip export controls creates regulatory put option; near-term clarity on GENIUS Act and OCC stablecoin rules aids sentiment",
+          "CoreWeave token trending (VVV) + private AI capex spend (inference, fine-tuning) remains robust despite macro uncertainty"
         ],
-        "counter_view": "If Trump signs restrictive export bill or accelerates China sanctions, NVDA loses 10–15% upside into Q3 2026; valuation compression on lost addressable market despite capex resilience.",
-        "expression": "Long NVDA core position (200–250 shares if capital allows); hedge with long Sep 2026 190 puts or collar (buy 190 put, sell 220 call) to cap downside risk while capping upside."
+        "counter_view": "NVDA multiple compression justified if enterprise capex slows on Trump policy uncertainty; China export control tightening reduces addressable market; Fed rate cuts may not arrive as expected.",
+        "expression": "Long NVDA call spreads (June 2026 $140/$160 call spread) for capped upside/defined risk; or accumulate NVIDIA equity on weakness to $120-130"
       },
       {
-        "thesis": "Long DXY into Q3 2026 as geopolitical risk (Ukraine debt restructuring uncertainty, Iran tensions) and Fed rate expectations for 2027 create defensive dollar demand, offsetting rate-cut sentiment.",
-        "horizon": "60–90 days",
+        "thesis": "Ethereum's post-quantum cryptography roadmap (PQ Orbit backing) underpriced vs. Bitcoin quantum-threat narrative; ETH/BTC re-rating higher through 2026-H2.",
+        "horizon": "120-180 days",
         "supporting_signals": [
-          "CNBC: PCE inflation data imminent; market pricing 2027 rate-hike expectations → potential surprise if print hot (supporting stronger dollar).",
-          "IMF warns Ukrainian debt unsustainable; Christmas ceasefire fragility (BBC/CNBC) = elevated geopolitical premium → flight-to-safety USD bid.",
-          "Trump Iran hesitation (\"no immediate plan\" per BBC/CNBC) reduces military-conflict tail risk but increases diplomatic uncertainty → risk-parity supports USD over risk assets."
+          "Cointelegraph: Ethereum devs officially back PQ Orbit for post-quantum consensus; reduces quantum-existential risk narrative vs. Bitcoin",
+          "CoinDesk: Ethereum's quantum plan favors largest ETH stakers, creating institutional staking yield narrative alongside tech upgrade",
+          "Bitcoin quantum concerns (Claude's review) spiked volatility and pricing uncertainty; Ethereum's proactive upgrade roadmap differentiates narrative"
         ],
-        "counter_view": "If PCE disappoints (cooler inflation) or Ukraine ceasefire extends into 2027, risk-on sentiment reverses, dollar weakens as Fed cut expectations rise and capital rotates into EM, commodities, and crypto.",
-        "expression": "Long DXY via iShares US Dollar ETF (UUP); or long USD/JPY carry trade via FX futures or currency forwards; hedge with long GLD (gold as inflation/uncertainty backstop)."
+        "counter_view": "Post-quantum upgrade remains theoretical; Bitcoin may also implement quantum-safe hard fork with equal credibility; Ethereum execution risk on consensus layer upgrades remains material.",
+        "expression": "Long ETH/BTC ratio via spot or perps (target 0.095-0.10 by Dec 2026); or long ETH call spread vs. short BTC call spread (synthetic ratio bet)"
       },
       {
-        "thesis": "Short Zcash or trim ZEC position into Q2 2026 as quantum-resilience narrative inverts, reducing differentiation vs Bitcoin; market likely reprices privacy coin premium as cryptographic confidence rises across blockchain asset class.",
-        "horizon": "30–60 days",
+        "thesis": "US domestic equities (Russell 2000, farm/energy beneficiaries) outperform on Trump farm bill + energy rebate programs; small caps and regional banks re-rate higher into 2026-H2.",
+        "horizon": "120-180 days",
         "supporting_signals": [
-          "CoinDesk: Zcash outperformed Bitcoin in latest bounce, but reporter notes \"that's only half the story\" — implying narrative exhaustion.",
-          "Anthropic quantum-defense audit (CoinDesk) has rally Bitcoin and Ethereum; ZEC's historical \"quantum-resistant privacy\" positioning loses scarcity/urgency as broader ecosystem de-risks quantum threat.",
-          "Hacker News trending: Cloudflare stops claiming non-training on user data (cryptography trust erosion risk), but this is privacy/regulatory noise, not fundamental Zcash utility driver."
+          "Trump signs farm bill (SNAP beneficiaries, ethanol, beef producers gain); agriculture and domestic supply chain narratives re-gain policy tailwinds",
+          "Energy Department approves state home energy rebate programs ($14k+ per household potential); green capex survives Trump administration via rebate mechanism",
+          "Republican consumer confidence collapse creates counter-trade opportunity for small-cap domestic beneficiaries; market pricing macro headwind vs. policy support"
         ],
-        "counter_view": "If quantum threat narrative re-accelerates or new Anthropic research identifies encryption gaps in Bitcoin/Ethereum, ZEC could re-rate as differentiated hedge; privacy regulatory tailwinds (France tokenization, EU MiCA) could sustain ZEC bid.",
-        "expression": "Short ZEC perps on Hyperliquid or Bybit (2–5x leverage, tight stops at +10% if narrative reverses); or buy ZEC puts (if options available) or trim spot position gradually into bounces toward 2026-06-30."
+        "counter_view": "Farm bill is minor vs. macro uncertainty (tariffs, immigration policy, rate cuts); energy rebates face implementation delays and budget constraints; small-cap earnings may still disappoint.",
+        "expression": "Long IWM (Russell 2000 ETF) with 2026-Q4 $2500 call spread; or direct long positions in regional banks (RRGB, PFF ETF) + agricultural equipment (CNH, AGCO)"
       },
       {
-        "thesis": "Long yield (long-duration TLT or ZROZ) into Q3 2026 if Ukraine debt restructuring stalls or ceasefire breaks down, triggering demand-shock flight-to-safety and Fed pivot toward easing.",
-        "horizon": "90–120 days",
+        "thesis": "Dollar weakness (DXY sub-100 by Q4 2026) if Fed cuts and Trump geopolitical volatility spikes; long commodities (gold, oil), short USD; crypto benefits from lower real rates.",
+        "horizon": "150-180 days",
         "supporting_signals": [
-          "IMF warns Ukrainian debt unsustainable; BBC reports Russian holiday ceasefire fragility → tail risk of renewed conflict pushing macro uncertainty and safe-haven demand.",
-          "CNBC: PCE imminent; if inflation surprise is weak, 2027 rate-cut expectations could accelerate, crushing real yields and supporting duration.",
-          "Trump Iran hesitation reduces geopolitical premium on oil/equities, redirecting capital into bonds if risk-off accelerates."
+          "CNBC: Republican consumer confidence collapsed; Fed rate-cut expectations rising despite inflation data",
+          "Trump administration commits to farm bill and energy spending (domestic stimulus); deficits widen, USD bear case strengthens",
+          "CoinDesk: Bitcoin price sensitive to rate expectations; lower USD real rates reduce opportunity cost of holding BTC"
         ],
-        "counter_view": "If PCE prints hot or Ukraine ceasefire extends into 2027, inflation expectations rise and Fed delays cuts → yields rise, TLT sells off. Tech earnings (Q2 2026 season) could boost growth narrative, supporting shorter duration.",
-        "expression": "Long TLT (20+ year Treasuries ETF) or long ZROZ (zero-coupon long-duration ETF); or buy long-dated Treasury futures (ZB Dec 2026 contract); hedge with long VIX or short SPY if conviction weakens."
+        "counter_view": "Inflation persistence could keep Fed hawkish; Trump tariffs could weaken USD but risk capital flight to USD as 'safe haven'; geopolitical de-escalation (Iran deal, Ukraine ceasefire talks) could stabilize DXY.",
+        "expression": "Long gold (GLD ETF or gold futures) with 2026-10 $200+ target; short USD via DXY puts or long EUR/USD; long BTC as inflation hedge proxy"
       }
     ]
   }
