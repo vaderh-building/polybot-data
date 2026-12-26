@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T19:08:26.918307+00:00",
+  "generated_at_utc": "2026-12-26T00:46:31.477285+00:00",
   "live_signals": {
     "english_news": [
       {
@@ -25,17 +25,17 @@
       },
       {
         "source": "CNBC Top News",
-        "title": "Business is booming in the year-round Christmas town",
-        "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-        "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-        "published": "Thu, 24 Dec 2026 22:35:24 GMT"
-      },
-      {
-        "source": "CNBC Top News",
         "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
         "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
         "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
         "published": "Thu, 24 Dec 2026 14:18:35 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Business is booming in the year-round Christmas town",
+        "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+        "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+        "published": "Thu, 24 Dec 2026 22:35:24 GMT"
       },
       {
         "source": "CNBC Top News",
@@ -60,17 +60,10 @@
       },
       {
         "source": "BBC World",
-        "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-        "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-        "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 25 Dec 2026 13:03:48 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-        "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-        "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 24 Dec 2026 20:56:02 GMT"
+        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 25 Dec 2026 23:21:36 GMT"
       },
       {
         "source": "BBC World",
@@ -81,10 +74,10 @@
       },
       {
         "source": "BBC World",
-        "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-        "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+        "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+        "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
         "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 25 Dec 2026 17:30:13 GMT"
+        "published": "Fri, 25 Dec 2026 21:15:05 GMT"
       },
       {
         "source": "BBC World",
@@ -95,6 +88,13 @@
       },
       {
         "source": "BBC World",
+        "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+        "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+        "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 25 Dec 2026 19:26:38 GMT"
+      },
+      {
+        "source": "BBC World",
         "title": "Demand for cash jumps in Canada after cyber-attack warning",
         "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
         "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
@@ -102,17 +102,17 @@
       },
       {
         "source": "BBC World",
-        "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-        "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-        "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 25 Dec 2026 17:00:53 GMT"
-      },
-      {
-        "source": "BBC World",
         "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
         "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
         "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
         "published": "Fri, 25 Dec 2026 00:22:28 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "DR Congo floods kill at least 115 in Kinshasa",
+        "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+        "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 24 Dec 2026 23:14:26 GMT"
       },
       {
         "source": "CoinDesk",
@@ -172,78 +172,72 @@
       },
       {
         "source": "Cointelegraph",
-        "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin went mainstream, but can it stay revolutionary?\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg\" /></p><p>As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decent",
-        "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 25 Dec 2026 18:00:00 +0000"
+        "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+        "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Lido operator Launchnodes to exit Ethereum validators following security breach\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg\" /></p><p>An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.</p>",
+        "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 25 Dec 2026 21:50:46 +0000"
       }
     ],
     "chinese_news": [],
     "hacker_news": [
       {
         "source": "Hacker News",
-        "title": "Opus disagreed with my decisions changed my project and lied about it",
-        "summary": "score: 688, comments: 280",
-        "link": "https://twitter.com/ky__zo/status/2136193907243286847",
-        "score": 688
+        "title": "Freenet 1.0",
+        "summary": "score: 670, comments: 213",
+        "link": "https://freenet.org/about/news/freenet-1-0/",
+        "score": 670
       },
       {
         "source": "Hacker News",
         "title": "The Grug Brained Developer (2022)",
-        "summary": "score: 448, comments: 151",
+        "summary": "score: 568, comments: 185",
         "link": "https://grugbrain.dev/",
-        "score": 448
+        "score": 568
       },
       {
         "source": "Hacker News",
         "title": "Found a backdoor on my NixOS laptop",
-        "summary": "score: 373, comments: 242",
+        "summary": "score: 507, comments: 390",
         "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-        "score": 373
+        "score": 507
       },
       {
         "source": "Hacker News",
-        "title": "KFC Japan breach exposes up to 17.45M app accounts",
-        "summary": "score: 201, comments: 121",
-        "link": "https://japan.kfc.co.jp/news_release/8208",
-        "score": 201
+        "title": "Inference Cooperative",
+        "summary": "score: 279, comments: 106",
+        "link": "https://docs.inference.coop/",
+        "score": 279
       },
       {
         "source": "Hacker News",
         "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-        "summary": "score: 155, comments: 114",
+        "summary": "score: 246, comments: 165",
         "link": "https://news.ycombinator.com/item?id=51050528",
-        "score": 155
+        "score": 246
       },
       {
         "source": "Hacker News",
-        "title": "Inference Cooperative is AI under users' control",
-        "summary": "score: 151, comments: 52",
-        "link": "https://docs.inference.coop/",
-        "score": 151
+        "title": "Challenging projects every programmer should try (2019)",
+        "summary": "score: 114, comments: 58",
+        "link": "https://austinhenley.com/blog/challengingprojects.html",
+        "score": 114
       },
       {
         "source": "Hacker News",
-        "title": "France suspends online fine payments after ANSSI confirms compromise",
-        "summary": "score: 122, comments: 34",
-        "link": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-        "score": 122
+        "title": "Ask HN: What fiction books have you been reading in 2026?",
+        "summary": "score: 113, comments: 250",
+        "link": "https://news.ycombinator.com/item?id=51053147",
+        "score": 113
       },
       {
         "source": "Hacker News",
-        "title": "Ask HN: Christmas HN Edition?",
-        "summary": "score: 79, comments: 28",
-        "link": "https://news.ycombinator.com/item?id=51050983",
-        "score": 79
+        "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+        "summary": "score: 104, comments: 3",
+        "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+        "score": 104
       }
     ],
     "crypto_trending": [
-      {
-        "source": "CoinGecko Trending",
-        "title": "Inku the Cat (INKU)",
-        "summary": "market cap rank: 871",
-        "link": "https://www.coingecko.com/en/coins/inku-the-cat"
-      },
       {
         "source": "CoinGecko Trending",
         "title": "Bitcoin (BTC)",
@@ -252,165 +246,170 @@
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Zcash (ZEC)",
-        "summary": "market cap rank: 11",
-        "link": "https://www.coingecko.com/en/coins/zcash"
+        "title": "Monero (XMR)",
+        "summary": "market cap rank: 14",
+        "link": "https://www.coingecko.com/en/coins/monero"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Official Trump (TRUMP)",
-        "summary": "market cap rank: 122",
-        "link": "https://www.coingecko.com/en/coins/official-trump"
+        "title": "Starknet (STRK)",
+        "summary": "market cap rank: 98",
+        "link": "https://www.coingecko.com/en/coins/starknet"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Pi Network (PI)",
-        "summary": "market cap rank: 83",
-        "link": "https://www.coingecko.com/en/coins/pi-network"
+        "title": "NEAR Protocol (NEAR)",
+        "summary": "market cap rank: 26",
+        "link": "https://www.coingecko.com/en/coins/near"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Uniswap (UNI)",
-        "summary": "market cap rank: 28",
-        "link": "https://www.coingecko.com/en/coins/uniswap"
+        "title": "Solana (SOL)",
+        "summary": "market cap rank: 7",
+        "link": "https://www.coingecko.com/en/coins/solana"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Algorand (ALGO)",
-        "summary": "market cap rank: 66",
-        "link": "https://www.coingecko.com/en/coins/algorand"
+        "title": "Chainlink (LINK)",
+        "summary": "market cap rank: 16",
+        "link": "https://www.coingecko.com/en/coins/chainlink"
+      },
+      {
+        "source": "CoinGecko Trending",
+        "title": "Canton (CC)",
+        "summary": "market cap rank: 23",
+        "link": "https://www.coingecko.com/en/coins/canton"
       }
     ]
   },
   "analysis": {
     "prediction_markets_to_watch": [
       {
-        "market_title": "Will Bitcoin close above $55,000 on 2026-06-30?",
+        "market_title": "Will Bitcoin close 2026 above $60,000?",
         "venue": "Polymarket",
-        "why_now": "BTC at $50K with Santa rally holding; Glassnode warns bottom may not be in—creates binary volatility play into Q2 2026 earnings season.",
-        "signal_source": "Cointelegraph (Bitcoin taps $50K), Glassnode on-chain analysis, Bitcoin ETF inflows reversing outflows on Dec 24"
+        "why_now": "BTC at $50K with Santa rally intact, but Glassnode warns market bottom may not be priced in; macro uncertainty (chip war, Russia-Ukraine) creates volatility on both sides.",
+        "signal_source": "Cointelegraph (Bitcoin taps $50K, Glassnode warning); BBC (China warns of US chip law trade war)"
       },
       {
-        "market_title": "Will the Fed cut rates below 3.5% by 2026-12-31?",
+        "market_title": "Will the Fed cut rates before June 30, 2026?",
         "venue": "Kalshi",
-        "why_now": "Energy rebate programs resuming under Trump administration signal fiscal stimulus; copper investment gap and infrastructure spending could inflate, forcing Powell's hand.",
-        "signal_source": "Energy Department home rebate approvals, BBC on US chip law trade war risks, copper $332B mining investment gap"
+        "why_now": "Energy rebate programs resuming under Trump administration signal fiscal stimulus; inflation narrative shifting; macro traders need clarity on rate path.",
+        "signal_source": "CNBC (States launch home energy rebates after hiatus)"
       },
       {
-        "market_title": "Will a major US cybersecurity breach exceed $1 billion in damages by 2026-12-31?",
+        "market_title": "Will Ethereum close above $3,000 by end of Q2 2026?",
+        "venue": "Polymarket",
+        "why_now": "Ethereum down 48% YTD; Lido operator security breach and broader validator concerns create capitulation sentiment; XRP quantum upgrade (March 2027 vote) and Cardano constitutional update suggest protocol-layer narrative rotation.",
+        "signal_source": "CoinDesk (Lido operator exit, Ripple quantum security, Cardano constitutional update); CNBC (Tom Lee Bitmine losses)"
+      },
+      {
+        "market_title": "Will a major US bank suffer a reported cyber-attack or data breach before October 2026?",
         "venue": "Manifold",
-        "why_now": "Coinbase $80M exploit, Canada cash-hoarding panic post-cyber-attack warning, Rick Heitzmann calling cybersecurity his top 2027 play—AI weaponization is real and accelerating.",
-        "signal_source": "CoinDesk Coinbase exploit, BBC Canada cyber-attack demand surge, CNBC Rick Heitzmann FirstMark thesis, Hacker News KFC Japan 17.45M breach"
+        "why_now": "AI-weaponized cyber attacks dominate headlines; Coinbase $80M exploit on Christmas; Canadian cash demand surge post-cyber-attack warning shows institutional vulnerability awareness.",
+        "signal_source": "CNBC (AI accelerating cyberattacks, Rick Heitzmann cybersecurity thesis); CoinDesk (Coinbase exploit); BBC (Canada cash demand spike)"
       },
       {
-        "market_title": "Will Ethereum close below $1,500 on 2026-08-15?",
+        "market_title": "Will XRP outperform BTC (on a % return basis) through December 2026?",
         "venue": "Polymarket",
-        "why_now": "ETH down 48% YTD per Tom Lee context; Ripple XRP quantum upgrade (March 2027) and Cardano constitutional updates signal competitive pressure on Ethereum's L1 dominance.",
-        "signal_source": "CoinDesk Tom Lee Bitmine analysis, Ripple quantum security vote March 2027, Cardano constitution upgrade, ETH YTD performance vs BTC"
-      },
-      {
-        "market_title": "Will the Trump World Liberty Financial crypto bank launch by 2026-12-31?",
-        "venue": "Polymarket",
-        "why_now": "UAE 'Spy Sheikh' divests 49% stake; Democrats investigating foreign policy linkage creates binary regulatory clarity event with high crypto Twitter relevance.",
-        "signal_source": "CNBC Trump family World Liberty Financial, UAE divestment, Democratic investigation prep"
+        "why_now": "Ripple quantum-security narrative (March 2027 vote) is early-stage differentiator; regulatory clarity from SEC breaking down Wall Street-crypto barriers is XRP-positive; market repricing layer-1 technical moats.",
+        "signal_source": "CoinDesk (Ripple quantum security upgrade, SEC breaking barriers); trending token: XRP momentum"
       }
     ],
     "market_questions_to_create": [
       {
-        "question": "Will the XRP/BTC ratio exceed 0.00005 by 2026-09-30, driven by Ripple's March 2027 quantum security upgrade vote?",
-        "deadline": "2026-09-30",
-        "resolution_source": "CoinMarketCap XRP/BTC pairing, Ripple official announcement of quantum upgrade completion status",
-        "why_underpriced": "Ripple's proactive quantum security narrative is underpriced vs. competitive threat to Ethereum; crypto market underestimates regulatory clarity gains from quantum-resistant ledgers.",
-        "trigger_signal": "CoinDesk: Ripple brings forward XRP's quantum security upgrade with March 2027 vote target"
+        "question": "Will the US impose tariffs >25% on Chinese semiconductor imports before September 1, 2026?",
+        "deadline": "2026-09-01",
+        "resolution_source": "US Office of Trade Representative official tariff schedule; USTR.gov announcements",
+        "why_underpriced": "Trump administration chip law rhetoric is live and acknowledged as trade-war risk by China; market is pricing policy risk below realized volatility in related equity futures (NVDA, AMD, TSM ADR).",
+        "trigger_signal": "BBC: China warns of global economic chaos over US chip law; Trump acknowledges large-scale trade war risk"
       },
       {
-        "question": "Will China's ban on building, selling, and storing bitcoin mining machines reduce global BTC hash rate by >15% by 2026-12-31?",
-        "deadline": "2026-12-31",
-        "resolution_source": "Blockchain.com BTC network hash rate, China regulatory enforcement filings, mining pool data (Foundry, AntPool)",
-        "why_underpriced": "English media underplaying enforcement timeline; Chinese regulatory action historically moves faster than Western expectations.",
-        "trigger_signal": "CoinDesk: China moves to ban building, selling and even storing bitcoin mining machines"
+        "question": "Will Monero (XMR) trading volume on major exchanges exceed Bitcoin volume on a weekly basis at any point before July 2026?",
+        "deadline": "2026-07-31",
+        "resolution_source": "CoinGecko 24h volume comparison; Binance, Kraken, Coinbase reported volumes",
+        "why_underpriced": "Weaponized AI and cybersecurity focus (Hacker News: backdoor found, security discussions) may drive privacy-coin adoption; Canadian cash-demand surge post-cyber-attack warning signals refuge demand for untrackable assets.",
+        "trigger_signal": "Cointelegraph (XMR trending); CNBC (cyberattacks, cash demand); Hacker News (NixOS backdoor, security concerns)"
       },
       {
-        "question": "Will S&P 500 Cybersecurity ETF (CIBR) outperform SPY by >12% by 2026-12-31?",
-        "deadline": "2026-12-31",
-        "resolution_source": "Yahoo Finance CIBR vs SPY total return comparison, FirstMark Capital quarterly investment disclosures",
-        "why_underpriced": "Rick Heitzmann's 'aggressively investing in cybersecurity' thesis underpriced in equities; Coinbase exploit + Canada panic + AI weaponization narrative under-reflected in ETF valuations.",
-        "trigger_signal": "CNBC Rick Heitzmann: Weaponized AI makes cybersecurity my top play in 2027"
-      },
-      {
-        "question": "Will copper prices rebound above $4.50/lb by 2026-10-15, driven by $332B mining investment acceleration?",
+        "question": "Will Cardano (ADA) price close above $1.50 by October 15, 2026?",
         "deadline": "2026-10-15",
-        "resolution_source": "COMEX copper futures settlement price, US Geological Survey mining capex reports",
-        "why_underpriced": "Supply-gap thesis ($332B investment needed by 2050) is long-dated but capex announcements cluster 6–12 months ahead; commodity market underweights forward investment signals.",
-        "trigger_signal": "CNBC: Copper faces a $332 billion mining investment gap even as prices slide"
+        "resolution_source": "CoinGecko daily close; major exchange spot prices",
+        "why_underpriced": "Constitutional update narrative (CoinDesk) is under-signaled in mainstream markets; competing protocol upgrades (Ripple quantum, Ethereum recovery) may trigger comparative revaluation of governance-focused chains.",
+        "trigger_signal": "CoinDesk (Cardano constitutional update vote); trending token NEAR and Starknet suggest layer-1 rerating phase"
       },
       {
-        "question": "Will Sberbank's bitcoin trading service (now rolled out to all clients) accumulate >100,000 BTC in custody by 2026-12-31?",
+        "question": "Will OpenAI announce a partnership or integration with a major traditional finance institution before December 31, 2026?",
         "deadline": "2026-12-31",
-        "resolution_source": "Sberbank official disclosures, Chainalysis/Glassnode wallet tracking, Russian regulatory filings",
-        "why_underpriced": "Sanctioned Russian bank normalizing BTC trading signals geopolitical shift away from USD; Western media underplaying scope of non-Western crypto adoption.",
-        "trigger_signal": "CoinDesk: Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients"
+        "resolution_source": "Official OpenAI press release, SEC filings of financial institutions, TechCrunch/CNBC coverage",
+        "why_underpriced": "SEC breaking down Wall Street-crypto barriers; Rick Heitzmann thesis on AI-driven enterprise adoption; Erik Voorhees' $1B private AI company (CoinDesk) signals venture capital acceleration in AI-finance intersection.",
+        "trigger_signal": "CoinDesk (Venice AI company, SEC breaking barriers); CNBC (AI acceleration narratives)"
+      },
+      {
+        "question": "Will NVDA stock correct >15% from May 1 to June 30, 2026, amid chip-trade war escalation?",
+        "deadline": "2026-06-30",
+        "resolution_source": "Yahoo Finance historical close; NVDA official quote",
+        "why_underpriced": "China chip ban (CoinDesk) + Trump trade war acknowledgment (BBC) create downside tail risk; cybersecurity spending surge (CNBC) may offset, but near-term tariff shock is under-hedged in mega-cap tech.",
+        "trigger_signal": "BBC (China chip ban, Trump trade war), CoinDesk (China bans bitcoin mining machines, extending tech decoupling)"
       }
     ],
     "investment_theses": [
       {
-        "thesis": "Long cybersecurity infrastructure (CIBR, CrowdStrike, Palo Alto Networks) into 2026-Q4 on AI-weaponized attack acceleration + enterprise budget reallocation.",
-        "horizon": "6–9 months",
+        "thesis": "Cybersecurity equity and infrastructure plays outperform SPY through 2026 as AI-weaponized attacks accelerate; express via CRWD, NET, or CrowdStrike/Cloudflare sector rotation.",
+        "horizon": "6-12 months",
         "supporting_signals": [
-          "CNBC Rick Heitzmann calling cybersecurity 'top play in 2027' with FirstMark's aggressive capital deployment",
-          "Coinbase $80M exploit on live platform (CoinDesk)",
-          "Canada demand surge for physical cash post-cyber-attack warning (BBC)",
-          "Hacker News trending: France ANSSI confirms online payment compromise, NixOS backdoor discovery",
-          "CNBC: AI is accelerating cyberattacks, hackers using familiar break-in tactics"
+          "CNBC: Rick Heitzmann (FirstMark) aggressively investing in cybersecurity due to AI-driven attacks",
+          "CoinDesk: Coinbase $80M exploit on Christmas; Lido operator security breach",
+          "BBC: Canadian cyber-attack warning drives cash demand spike—institutional recognition of systemic risk",
+          "Hacker News: NixOS backdoor discovery, security-focused discussions trending"
         ],
-        "counter_view": "Cybersecurity stocks already priced in 2024–2025 security scare cycles; valuations may face compression if breach rates stabilize and enterprise capex rotates to AI chips (NVDA) instead.",
-        "expression": "Long CIBR ETF (cybersecurity basket) or long CrowdStrike (CRWD) + short NVDA (or pair trade) to isolate cybersecurity demand vs. chip-capex narrative"
+        "counter_view": "Enterprise CybSec budgets are already elevated; multiple compression if macro worsens and IT spending is cut; no guarantee AI attacks outpace defense innovation.",
+        "expression": "Long CRWD, NET, or leveraged CyberSecurity ETF (CYSEC); hedge with SPY call spreads to cap upside vs. index"
       },
       {
-        "thesis": "Long Bitcoin vs. Ethereum (long BTC, short ETH or long BTC/ETH ratio) through 2026-Q2 as quantum-upgrade narratives (Ripple XRP, Cardano) fragment L1 dominance without catching mainstream adoption.",
-        "horizon": "3–6 months",
+        "thesis": "BTC consolidates $45K-$55K through Q2 2026 as geopolitical risk (Russia-Ukraine, US-China chip war) balances hawkish Fed hold; ETH underperforms BTC due to validator/security concerns, but BTC/ETH ratio buy signals value shift to base layer.",
+        "horizon": "3-6 months",
         "supporting_signals": [
-          "BTC at $50K with Santa rally holding; Glassnode warns bottom may not be in—suggests further consolidation but upside bias (Cointelegraph)",
-          "ETH down 48% YTD (CoinDesk Tom Lee context) while BTC volatility attracts macro traders",
-          "Ripple XRP quantum upgrade (March 2027 vote) and Cardano constitution update signal competitive noise, not execution (CoinDesk)",
-          "Bitcoin ETF inflows reverse weekly outflows on Dec 24 (Cointelegraph)"
+          "Cointelegraph: Bitcoin $50K, Glassnode warns market bottom may not be in",
+          "CoinDesk: Lido operator exit, Ethereum validator security concerns",
+          "BBC: Russia missile attacks after ceasefire; China chip-law warning",
+          "CNBC: Tom Lee Bitmine losses imply near-term ether weakness"
         ],
-        "counter_view": "Ethereum's Shanghai/Dencun scaling improvements and DeFi ecosystem depth could re-rate ETH faster than quantum-upgrade hype drives XRP; Fed cuts (if they materialize) favors risk assets uniformly.",
-        "expression": "Long BTC spot or BTC Dec 2026 futures, short ETH or long BTC/ETH perp ratio on Binance/Deribit"
+        "counter_view": "Risk-on sentiment could reignite if Fed cuts rates; XRP quantum upgrade and Cardano constitutional narrative may trigger sector rotation into altcoins, reducing BTC dominance.",
+        "expression": "Long BTC spot or Q3 2026 perpetual; short or underweight ETH spot; long BTC/ETH ratio via inverse perps on ETH or spot trade"
       },
       {
-        "thesis": "Long US dollar (DXY) and short commodities (copper, oil) through 2026-Q2 as Trump chip-law trade-war rhetoric escalates, and China's mining ban tightens supply without immediate demand offset.",
-        "horizon": "2–4 months",
+        "thesis": "US-China chip/tech decoupling accelerates tariff implementation in H2 2026; semiconductor supply chain consolidation favors TSMC ADR, Samsung, Intel FOUNDRY services at expense of fabless design; express via semiconductor ETF (SMH) tactical underweight vs. foundry upside.",
+        "horizon": "6-12 months",
         "supporting_signals": [
-          "BBC: China warns of global economic chaos over US chip law; Trump acknowledges trade war risk",
-          "CoinDesk: China moves to ban building, selling, storing bitcoin mining machines—signals broader industrial policy tightening",
-          "CNBC: Copper hit one-year low; $332B mining investment gap by 2050 suggests capex delays under trade uncertainty",
-          "Energy rebate programs resuming signal US fiscal stimulus but also inflation tail risk (Energy Department approvals)"
+          "BBC: China warns of economic chaos over US chip law; Trump acknowledges trade-war risk",
+          "CoinDesk: China bans building, selling, storing bitcoin mining machines—broader tech decoupling signal",
+          "CNBC: Copper mining investment gap ($332B by 2050) signals supply-chain reshoring demand"
         ],
-        "counter_view": "Trump may reverse chip-law enforcement (as he has signaled ambivalence); if he does, risk-on sentiment returns, DXY weakens, commodities rally hard. China retaliatory tariffs could boost USD demand but also trigger equity selloff.",
-        "expression": "Long DXY (US Dollar Index ETF), short copper (CU futures or CPER ETF), long DXY/SPY ratio hedge"
+        "counter_view": "Trump may reverse course on tariffs if markets tank; China retaliation could target US agricultural/energy exports, forcing compromise; foundries already priced in for decoupling benefit.",
+        "expression": "Overweight TSMC ADR (TSM) and Samsung; underweight Broadcom (AVGO) and AMD; pair trade: Long TSM, Short AVGO"
       },
       {
-        "thesis": "Long undervalued cybersecurity and energy-transition plays (home energy rebates drive HVAC/solar demand 2026-2027) while avoiding concentration in single-name Trump-trade names (World Liberty Financial) until regulatory clarity.",
-        "horizon": "6–12 months",
+        "thesis": "Privacy-focused crypto (Monero, selective layer-1 chains) outperforms amid AI-driven surveillance and cybersecurity awareness; Hacker News security discourse + Canadian cash-demand spike signal institutional demand for untrackable settlement layers.",
+        "horizon": "3-9 months",
         "supporting_signals": [
-          "Energy Department approved home rebate programs for many states; consumers eligible for up to $14,000+ (CNBC)",
-          "Rick Heitzmann thesis suggests capital reallocation toward defensive growth (cybersecurity) and energy resilience",
-          "Trump World Liberty Financial UAE divestment signals regulatory risk; Democrats preparing investigation (CNBC)"
+          "Hacker News: NixOS backdoor, Freenet discussion (score 670) signals security-conscious developer mindset",
+          "BBC: Canada cyber-attack warning drives cash demand—proxy for digital-settlement risk aversion",
+          "Cointelegraph: XMR trending; privacy coin narrative re-emerging",
+          "CNBC: AI accelerating cyberattacks; surveillance angle implicit"
         ],
-        "counter_view": "Home energy rebate programs may face implementation delays or budget cuts if Trump pivots on green energy; cybersecurity ETFs already inflated with retail FOMO.",
-        "expression": "Long IVV (clean energy infrastructure basket) or XLE (energy sector ETF weighted toward renewables), pair with CIBR; avoid concentrated World Liberty Financial exposure until SEC/FinCEN clarity"
+        "counter_view": "Regulatory crackdown on privacy coins (US, EU) could suppress liquidity; mainstream adoption of privacy tech faces KYC/AML friction; XMR regulatory risk >upside from cyber-threat narrative.",
+        "expression": "Small long XMR spot (<5% portfolio); hedge regulatory risk via stablecoin (USDC) yield or cash equivalents; monitor SEC policy shifts before scaling"
       },
       {
-        "thesis": "Short Ether (ETH) and long Algorand (ALGO) or Cardano (ADA) as governance updates and quantum-readiness narratives attract developer migration away from Ethereum's legacy base layer.",
-        "horizon": "3–6 months",
+        "thesis": "Gold and DXY (US dollar index) rally into Q3 2026 as geopolitical risk (Russia, China, Middle East) triggers safe-haven rotation; Fed holds rates higher-for-longer, defending dollar against EMs; express via GLD + TLT (long Treasuries) pair or DXY long.",
+        "horizon": "6-12 months",
         "supporting_signals": [
-          "Cardano constitutional update (CoinDesk) + Ripple XRP quantum upgrade target (March 2027)",
-          "Ethereum underperformance vs Bitcoin (-48% YTD, Tom Lee)",
-          "Official Trump (TRUMP) token and niche tokens trending; suggests retail flight to community-driven L1s"
+          "BBC: Russia missile attacks, China economic chaos warning, Gaza/Sudan unrest—geopolitical risk priced low in equities",
+          "CNBC: States energy rebates signal fiscal stimulus, but inflation tail risk remains if supply chains break",
+          "CoinDesk: Sanctioned Sberbank rolling out Bitcoin trading—capital controls signal in Russia, USD flight implicit"
         ],
-        "counter_view": "Algorand and Cardano remain niche relative to Ethereum's DeFi moat; retail narrative shifts don't translate to adoption velocity. Ethereum's layer-2s (Arbitrum, Optimism) capture most real value.",
-        "expression": "Short ETH (or long ETH put spreads Dec 2026 / Jan 2027), long ALGO/ADA spot or small perp position on Binance; size according to risk tolerance (high beta play)"
+        "counter_view": "Trump may push for weaker dollar to boost exports; Fed cuts could arrive if recession fears spike; gold's real yield is already elevated, limiting upside.",
+        "expression": "Long GLD (gold ETF); long DXY call spread; pair with short EEM (emerging markets) for geopolitical beta hedge"
       }
     ]
   }
