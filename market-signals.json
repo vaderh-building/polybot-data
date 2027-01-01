@@ -1,7 +1,14 @@
 {
-  "generated_at_utc": "2026-12-31T20:20:55.185046+00:00",
+  "generated_at_utc": "2027-01-01T01:45:43.725846+00:00",
   "live_signals": {
     "english_news": [
+      {
+        "source": "CNBC Top News",
+        "title": "Trump hikes Canada auto tariffs to 35%",
+        "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+        "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+        "published": "Thu, 31 Dec 2026 23:22:08 GMT"
+      },
       {
         "source": "CNBC Top News",
         "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
@@ -11,10 +18,10 @@
       },
       {
         "source": "CNBC Top News",
-        "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-        "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-        "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-        "published": "Thu, 31 Dec 2026 19:21:31 GMT"
+        "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+        "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+        "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+        "published": "Thu, 31 Dec 2026 21:18:13 GMT"
       },
       {
         "source": "CNBC Top News",
@@ -25,17 +32,24 @@
       },
       {
         "source": "CNBC Top News",
-        "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-        "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
-        "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-        "published": "Thu, 31 Dec 2026 16:20:58 GMT"
+        "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+        "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+        "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+        "published": "Thu, 31 Dec 2026 17:45:33 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-        "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
-        "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-        "published": "Thu, 31 Dec 2026 17:37:44 GMT"
+        "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+        "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+        "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+        "published": "Thu, 31 Dec 2026 20:07:56 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+        "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+        "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "published": "Thu, 31 Dec 2026 19:21:31 GMT"
       },
       {
         "source": "CNBC Top News",
@@ -45,18 +59,32 @@
         "published": "Wed, 30 Dec 2026 23:13:14 GMT"
       },
       {
-        "source": "CNBC Top News",
-        "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-        "summary": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
-        "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-        "published": "Thu, 31 Dec 2026 15:23:57 GMT"
+        "source": "BBC World",
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 31 Dec 2026 23:49:15 GMT"
       },
       {
-        "source": "CNBC Top News",
-        "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-        "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
-        "link": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-        "published": "Thu, 31 Dec 2026 18:06:35 GMT"
+        "source": "BBC World",
+        "title": "'The toughest year for Cubans' - BBC reports from Havana",
+        "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+        "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 31 Dec 2026 21:09:02 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Trump says US working to get stranded Americans out of Cuba",
+        "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+        "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 31 Dec 2026 21:46:27 GMT"
+      },
+      {
+        "source": "BBC World",
+        "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+        "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+        "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 01 Jan 2027 01:08:55 GMT"
       },
       {
         "source": "BBC World",
@@ -67,6 +95,13 @@
       },
       {
         "source": "BBC World",
+        "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+        "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 31 Dec 2026 20:15:31 GMT"
+      },
+      {
+        "source": "BBC World",
         "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
         "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
         "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
@@ -74,45 +109,10 @@
       },
       {
         "source": "BBC World",
-        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-        "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 31 Dec 2026 20:15:31 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-        "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-        "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 31 Dec 2026 08:35:33 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "Trump signs legislation to ban Chinese cars from US market",
-        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-        "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 31 Dec 2026 07:20:23 GMT"
-      },
-      {
-        "source": "BBC World",
         "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
         "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
         "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
         "published": "Thu, 31 Dec 2026 17:09:13 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-        "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-        "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 31 Dec 2026 11:08:35 GMT"
-      },
-      {
-        "source": "BBC World",
-        "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-        "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-        "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 31 Dec 2026 10:52:37 GMT"
       },
       {
         "source": "CoinDesk",
@@ -183,78 +183,66 @@
       {
         "source": "Hacker News",
         "title": "ChatGPT Desktop uploads local code with training and analytics off",
-        "summary": "score: 1087, comments: 389",
+        "summary": "score: 1309, comments: 466",
         "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-        "score": 1087
+        "score": 1309
       },
       {
         "source": "Hacker News",
-        "title": "Tell HN: Happy New Year",
-        "summary": "score: 579, comments: 219",
-        "link": "https://news.ycombinator.com/item?id=51130763",
-        "score": 579
-      },
-      {
-        "source": "Hacker News",
-        "title": "Most frontier labs are tracking you, and you cannot stop them",
-        "summary": "score: 360, comments: 166",
-        "link": "https://awfulaitools.com/blog",
-        "score": 360
-      },
-      {
-        "source": "Hacker News",
-        "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-        "summary": "score: 309, comments: 201",
-        "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-        "score": 309
+        "title": "Grok 5",
+        "summary": "score: 686, comments: 487",
+        "link": "https://spacexsi.com/news/grok-5",
+        "score": 686
       },
       {
         "source": "Hacker News",
         "title": "Claude Sift Beacon Evidence",
-        "summary": "score: 308, comments: 479",
+        "summary": "score: 652, comments: 533",
         "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-        "score": 308
+        "score": 652
       },
       {
         "source": "Hacker News",
-        "title": "Performance Prompts",
-        "summary": "score: 241, comments: 37",
-        "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-        "score": 241
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "summary": "score: 568, comments: 139",
+        "link": "https://river.ai/river-1-base",
+        "score": 568
       },
       {
         "source": "Hacker News",
-        "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-        "summary": "score: 237, comments: 73",
-        "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-        "score": 237
+        "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+        "summary": "score: 248, comments: 162",
+        "link": "https://news.ycombinator.com/item?id=51139671",
+        "score": 248
       },
       {
         "source": "Hacker News",
-        "title": "\"Good Enough\" Local Inference on Mac",
-        "summary": "score: 200, comments: 116",
-        "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-        "score": 200
+        "title": "What Do People Do All Day?",
+        "summary": "score: 146, comments: 92",
+        "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+        "score": 146
+      },
+      {
+        "source": "Hacker News",
+        "title": "Ask HN: Good Alternatives to Claude?",
+        "summary": "score: 127, comments: 76",
+        "link": "https://news.ycombinator.com/item?id=51139409",
+        "score": 127
+      },
+      {
+        "source": "Hacker News",
+        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+        "summary": "score: 125, comments: 91",
+        "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+        "score": 125
       }
     ],
     "crypto_trending": [
       {
         "source": "CoinGecko Trending",
-        "title": "Zcash (ZEC)",
-        "summary": "market cap rank: 10",
-        "link": "https://www.coingecko.com/en/coins/zcash"
-      },
-      {
-        "source": "CoinGecko Trending",
-        "title": "Magma Finance (MAGMA)",
-        "summary": "market cap rank: 101",
-        "link": "https://www.coingecko.com/en/coins/magma-finance"
-      },
-      {
-        "source": "CoinGecko Trending",
-        "title": "Bitcoin (BTC)",
-        "summary": "market cap rank: 1",
-        "link": "https://www.coingecko.com/en/coins/bitcoin"
+        "title": "Official Trump (TRUMP)",
+        "summary": "market cap rank: 124",
+        "link": "https://www.coingecko.com/en/coins/official-trump"
       },
       {
         "source": "CoinGecko Trending",
@@ -264,150 +252,161 @@
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Sui (SUI)",
-        "summary": "market cap rank: 36",
-        "link": "https://www.coingecko.com/en/coins/sui"
+        "title": "Magma Finance (MAGMA)",
+        "summary": "market cap rank: 98",
+        "link": "https://www.coingecko.com/en/coins/magma-finance"
       },
       {
         "source": "CoinGecko Trending",
-        "title": "Canton (CC)",
-        "summary": "market cap rank: 21",
-        "link": "https://www.coingecko.com/en/coins/canton"
+        "title": "Zcash (ZEC)",
+        "summary": "market cap rank: 10",
+        "link": "https://www.coingecko.com/en/coins/zcash"
       },
       {
         "source": "CoinGecko Trending",
         "title": "Starknet (STRK)",
         "summary": "market cap rank: 82",
         "link": "https://www.coingecko.com/en/coins/starknet"
+      },
+      {
+        "source": "CoinGecko Trending",
+        "title": "Bitcoin (BTC)",
+        "summary": "market cap rank: 1",
+        "link": "https://www.coingecko.com/en/coins/bitcoin"
+      },
+      {
+        "source": "CoinGecko Trending",
+        "title": "Venice Token (VVV)",
+        "summary": "market cap rank: 44",
+        "link": "https://www.coingecko.com/en/coins/venice-token"
       }
     ]
   },
   "analysis": {
     "prediction_markets_to_watch": [
       {
-        "market_title": "Will Bitcoin close above $52,000 by end of Q2 2026?",
+        "market_title": "Will Bitcoin close above $52,000 on 2026-06-30?",
         "venue": "Polymarket",
-        "why_now": "BTC volatility spike tied to Fed hawkish stance (FOMC minutes), Trump tariff shock, and Iran geopolitical premium; recent bounce above $51K suggests strong support but macro headwinds persist.",
-        "signal_source": "CoinDesk: 'FOMC minutes show Fed going full hawk; Nasdaq sinks to session low' + 'Bitcoin jumps above $51,000'"
+        "why_now": "BTC at $51K+ amid Fed hawkishness, tariff volatility, and geopolitical risk (Iran, Taiwan); bond selloff pressuring risk assets but crypto outperforming.",
+        "signal_source": "CoinDesk: 'FOMC minutes show Fed going full hawk'; Bitcoin jumps above $51,000; bond market meltdown"
       },
       {
-        "market_title": "Will U.S. impose tariffs exceeding 20% on Chinese EVs before 2026-12-31?",
+        "market_title": "Will Trump's auto tariffs on Canada trigger a Nafta renegotiation by 2026-12-31?",
         "venue": "Kalshi",
-        "why_now": "Trump signed ban on Chinese cars; copper tariff structure (15% now, 30% by 2028) suggests escalating trade war; motor industry faces major policy uncertainty.",
-        "signal_source": "BBC: 'Trump signs legislation to ban Chinese cars from US market'; CNBC: 'Copper prices jump the most since July 2025 after Trump's 15% tariff'"
+        "why_now": "35% tariff hike signals escalation; auto sector is North America's second-largest industry; renegotiation pressure mounting.",
+        "signal_source": "CNBC: Trump hikes Canada auto tariffs to 35%; BBC: 'could disrupt North America's automotive sector'"
       },
       {
-        "market_title": "Will Ethereum trade below $1,500 on 2026-06-30?",
+        "market_title": "Will U.S. crude oil (WTI) average above $85/barrel in Q2 2026?",
         "venue": "Polymarket",
-        "why_now": "Privacy protocol vulnerability warning ($500M at risk) + Ethereum researcher urging withdrawals signals potential smart contract risk premia; macro Fed hawkishness compounds downside.",
-        "signal_source": "Cointelegraph: 'Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk'"
+        "why_now": "Oil jumped on Iran strike rumors; Red Sea mine deployment by Houthis reducing chokepoint flow; geopolitical premium pricing in.",
+        "signal_source": "CNBC: Oil prices post biggest annual gain in 5 years; Houthis deploy mines at Red Sea chokepoint; Trump weighs Iran strikes"
       },
       {
-        "market_title": "Will the Fed cut rates at least once before 2026-09-30?",
-        "venue": "Kalshi",
-        "why_now": "FOMC minutes show 'full hawk' stance contradicts market pricing for near-term cuts; housing market forecast for 2027 hinges on rate path; Medicaid work requirements (Jan 1 effective) may pressure labor data.",
-        "signal_source": "CoinDesk: 'FOMC minutes show Fed going full hawk'; CNBC: '2027 housing market forecast: Mortgage rates, home prices and the AI wild card'"
+        "market_title": "Will Ethereum close 2026 above $3,000?",
+        "venue": "Manifold",
+        "why_now": "Privacy protocol withdrawal warnings ($500M at risk) and Ethereum researcher concerns signal upcoming smart contract scrutiny; regulatory headwinds vs. post-quantum upgrade optimism.",
+        "signal_source": "Cointelegraph: Ethereum researcher urges privacy protocol withdrawals; CoinDesk: rough consensus on Bitcoin Waystone quantum upgrade"
       },
       {
-        "market_title": "Will U.S. conduct military strikes on Iran before 2026-06-30?",
+        "market_title": "Will the U.S. impose tariffs on refined copper exceeding 20% by 2026-09-30?",
         "venue": "Polymarket",
-        "why_now": "BBC reports Iran 'locked and loaded' and Trump 'weighs major US strikes'; oil prices jumped >6% on strike chatter; geopolitical tail risk now material for commodities and risk-off positioning.",
-        "signal_source": "BBC: 'Iran warns it is locked and loaded, as Trump reportedly weighs major US strikes'; CoinDesk: 'Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes'"
+        "why_now": "Trump already imposed 15% tariff (rising to 30% by 2028); copper futures rallied on tariff news; escalation cycle in play.",
+        "signal_source": "CNBC: Copper prices jump most since July 2025 after Trump's 15% tariff; duty rises to 30% in 2028"
       }
     ],
     "market_questions_to_create": [
       {
-        "question": "Will ZEC (Zcash) close above $200 on 2026-06-30?",
-        "deadline": "2026-06-30",
-        "resolution_source": "CoinGecko daily close, USD pair",
-        "why_underpriced": "Privacy coin receiving renewed attention amid post-quantum encryption urgency (NSA urges upgrade) and Ethereum privacy protocol vulnerabilities surfacing trader demand; ZEC listed in crypto trending signals momentum but no major market is pricing the quantum-driven privacy narrative.",
-        "trigger_signal": "CoinDesk: 'U.S. agencies, led by NSA, call for urgent post-quantum upgrade'; CoinDesk: 'Bitcoin developers update initial Waystone quantum upgrade proposal'; Cointelegraph trending: Zcash (ZEC)"
-      },
-      {
-        "question": "Will copper (HG=F continuous) trade above $4.50/lb on 2026-12-31?",
+        "question": "Will the Fed cut rates at least once between 2026-06-01 and 2026-12-31?",
         "deadline": "2026-12-31",
-        "resolution_source": "CME Group front-month copper futures settlement",
-        "why_underpriced": "Trump's 15% tariff on refined copper (rising to 30% by 2028) has already driven spot rally, but market underprices sustained demand from renewable energy buildout (solar, wind, battery storage themes for 2027) and AI data center infrastructure; Medicaid work requirements could suppress labor-driven demand but supply-side tariff shock dominates.",
-        "trigger_signal": "CNBC: 'Copper prices jump the most since July 2025 after Trump's 15% tariff'; CNBC: 'Energy investing outlook for 2027: Four themes to watch'"
+        "resolution_source": "Federal Reserve FOMC press releases and target federal funds rate announcements",
+        "why_underpriced": "Current 'full hawk' posture obscures upcoming data dependency; bond market stress (NYE meltdown) may force accommodation if asset prices crack further.",
+        "trigger_signal": "FOMC minutes show Fed going full hawk; but concurrent bond market meltdown and equity volatility suggest pivot risk in H2 2026"
       },
       {
-        "question": "Will New York finalize stablecoin regulatory framework ('GENIUS Act compliant') before 2026-09-30?",
+        "question": "Will U.S. military forces engage in direct combat operations against Iran by 2026-12-31?",
+        "deadline": "2026-12-31",
+        "resolution_source": "U.S. Department of Defense official statements, credible news wire (AP, Reuters, Bloomberg) confirmation of direct U.S. military action",
+        "why_underpriced": "Trump rhetoric on 'major strikes' is hawkish; but track record shows delay; market pricing binary outcome too high given gamesmanship.",
+        "trigger_signal": "Iran warns 'locked and loaded'; Trump reportedly discussed resuming major combat operations; oil jumped >6% on rumors"
+      },
+      {
+        "question": "Will any Chinese air taxi operator (Ehang or competitor) complete a commercial tourist flight outside China by 2026-09-30?",
         "deadline": "2026-09-30",
-        "resolution_source": "New York State Department of Financial Services official guidance or rulemaking notice",
-        "why_underpriced": "New York already signaled compliance ('New York says new stablecoin regime meets GENIUS Act standards'); crypto regulatory clarity is a major bid for institutional adoption; market underprices speed of formalization given crypto industry consensus-building now underway.",
-        "trigger_signal": "CoinDesk: 'New York says new stablecoin regime meets GENIUS Act standards'; Cointelegraph: 'Crypto's center of gravity moves to New York'"
+        "resolution_source": "Official operator certificates issued by non-Chinese aviation authorities; verified commercial passenger flights with revenue",
+        "why_underpriced": "Ehang already received Sri Lankan air operator certificate (first outside China); regulatory path clear; market underestimating deployment velocity.",
+        "trigger_signal": "Ehang received air operator certificate from Sri Lanka; FAA-AI firm deal signals U.S. modernization openness; momentum in Asian aviation tech"
       },
       {
-        "question": "Will Bittensor (TAO) price recover to above $400 by 2026-07-31 after security breach?",
-        "deadline": "2026-07-31",
-        "resolution_source": "CoinGecko daily close, USD pair",
-        "why_underpriced": "Serial attacker linked to 19 incidents vs. TAO ecosystem suggests systemic vulnerability, but Bittensor remains core AI infrastructure play; market may overshoot downside given contagion fear; recovery dynamics underpriced if fixes deployed rapidly.",
-        "trigger_signal": "Cointelegraph: 'A serial hacker? Bittensor attacker's wallets linked to 19 incidents'; Cointelegraph trending: Bittensor (TAO)"
+        "question": "Will Bitcoin's quantum-resistant upgrade (Waystone) achieve mainnet activation by 2026-12-31?",
+        "deadline": "2026-12-31",
+        "resolution_source": "Bitcoin Core repository merge of Waystone code; mainnet activation flag in latest consensus rules (block version bump or taproot extension)",
+        "why_underpriced": "NSA urgency on post-quantum crypto driving narrative; CoinDesk signals 'rough consensus in sight'; developer velocity underestimated.",
+        "trigger_signal": "U.S. NSA calls for urgent post-quantum upgrade; Bitcoin developers update Waystone proposal with rough consensus; ZEC/DASH privacy coins trending"
       },
       {
-        "question": "Will U.S. election-linked political prediction market volume exceed $500M cumulative by 2026-11-30?",
-        "deadline": "2026-11-30",
-        "resolution_source": "Polymarket + Kalshi + Manifold reported volumes (official API or press releases)",
-        "why_underpriced": "Hacker News headline: 'US enacts first law banning prediction market contracts tied to war, terrorism' suggests regulatory clarification is *enabling* political betting; crypto-native traders migrating to regulated venues post-ban; institutional adoption of prediction markets as macro hedge accelerating.",
-        "trigger_signal": "Hacker News: 'US enacts first law banning prediction market contracts tied to war, terrorism'; CoinDesk: 'Crypto's center of gravity moves to New York'"
+        "question": "Will New York's new stablecoin regime (GENIUS Act) result in at least 3 regulated stablecoin issuers launching by 2026-12-31?",
+        "deadline": "2026-12-31",
+        "resolution_source": "New York DFS public register of approved stablecoin issuers and their launch announcements; verified mainnet issuance",
+        "why_underpriced": "New York just confirmed regime meets GENIUS standards; regulatory clarity removes barrier; issuer pipeline likely overweight late 2026.",
+        "trigger_signal": "New York says new stablecoin regime meets GENIUS Act standards; Crypto's center of gravity moves to New York; institutional demand rising"
       }
     ],
     "investment_theses": [
       {
-        "thesis": "Long copper (HG=F) and short long-duration Treasuries (TLT) into 2026 as Trump tariffs drive commodity inflation while Fed hawkishness caps duration demand.",
-        "horizon": "3–6 months (through 2026-Q3)",
+        "thesis": "Copper and energy commodities outperform equities through 2026-Q3 as tariff escalation and geopolitical risk (Iran, Taiwan, Red Sea) boost cyclical inflation.",
+        "horizon": "2–6 months",
         "supporting_signals": [
-          "CNBC: 'Copper prices jump the most since July 2025 after Trump's 15% tariff' (15% now, 30% by 2028 creates escalating cost shock)",
-          "CoinDesk: 'Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes' (immediate yield shock visible)",
-          "CoinDesk: 'FOMC minutes show Fed going full hawk; Nasdaq sinks to session low' (rate-cut expectations collapsing)"
+          "Copper futures rallied on 15% tariff announcement (rising to 30% by 2028); largest jump since July 2025",
+          "Oil prices post biggest annual gain in 5 years; WTI +6% on Iran strike rumors; Red Sea Houthi mine deployment reducing flow",
+          "CNBC Energy outlook flags nuclear, wind, solar, battery storage stocks trading far below analyst targets; value trap into value play"
         ],
-        "counter_view": "Recession risk from tariffs could flip to aggressive Fed cutting mid-2026, crushing commodities and rewarding bonds; Chinese retaliatory tariffs could collapse US export demand faster than priced.",
-        "expression": "Long HG=F copper futures / Short TLT ETF (3:1 notional ratio) or tactical long DXY (dollar strength from real rates) vs. short SPY"
+        "counter_view": "Recession fears if tariff transmission accelerates; demand destruction in developed markets (autos, manufacturing) could crash copper/oil faster than supply tightens.",
+        "expression": "Long DBC (commodities ETF) or specific long copper futures; short SPY or overweight SPY vs. energy sector rotation; pair trade: long XLE, short XLY (discretionary)"
       },
       {
-        "thesis": "Rotate into privacy-enhanced cryptocurrencies (ZEC, DASH, Monero proxies) and post-quantum cryptography plays (STRK, ICP) as NSA quantum-threat warnings and Ethereum privacy exploits drive institutional demand.",
-        "horizon": "2–4 months (through 2026-Q2)",
+        "thesis": "Bitcoin volatility premium elevated (50K-52K range unstable); tactical shorts near resistance on Fed hawkishness confirmation, reposition for Q2 2026 rebound if geopolitical tail risk eases.",
+        "horizon": "1–3 months",
         "supporting_signals": [
-          "CoinDesk: 'U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out'",
-          "Cointelegraph: 'Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk' (smart contract vulnerability signals privacy premium)",
-          "CoinDesk: 'Rough consensus in sight as Bitcoin developers update initial Waystone quantum upgrade proposal' (Bitcoin developer focus on quantum mitigates tail risk, rallying privacy narratives)",
-          "Cointelegraph trending: ZEC, DASH, STRK all active"
+          "Bitcoin jumped above $51K but battles $50K on last 2026 trading session; bond meltdown (NYE day massacre) hitting equities and BTC concurrently",
+          "FOMC minutes show full hawk; elevated real yields pressuring risk assets including crypto",
+          "Crypto center of gravity moving to New York; regulatory clarity (stablecoin regime) supports longer-term setup but near-term volatility unresolved"
         ],
-        "counter_view": "Post-quantum hype may be priced into small-cap L1s already; privacy coins face regulatory headwinds (MiCA, FinCEN scrutiny); quantum threat timeline is 10+ years, not months.",
-        "expression": "Long 60% ZEC / 30% STRK / 10% DASH (crypto privacy basket) OR synthetic via Polymarket ZEC $200 call spread vs. short SPY as macro hedge"
+        "counter_view": "Geopolitical 'risk-off' could accelerate to $45K or lower if Iran strikes occur; BTC may trade inversely to equity volatility (safe haven re-pricing).",
+        "expression": "Short BTC perps (1-2 month tenor) with tight stop at $53K; rotate into stablecoin yield (USDC lending at 5-7% annualized) if BTC corrects to $45-47K; ETH/BTC ratio fade (ETH underperforming on privacy protocol risk)"
       },
       {
-        "thesis": "Long renewable energy and battery storage ETFs (ICLN, CLEAN) into 2027 as tariff-driven copper inflation makes grid resilience and distributed storage economically mandatory for corporates.",
-        "horizon": "6–12 months (through 2026-Q4, into 2027)",
+        "thesis": "Quantum-resistant crypto (ZEC, DASH, Bitcoin Waystone momentum) outperforms broader crypto on NSA urgency narrative and developer consensus acceleration; select privacy coins spike on regulatory clarity fear.",
+        "horizon": "3–6 months",
         "supporting_signals": [
-          "CNBC: 'Energy investing outlook for 2027: Four themes to watch—solar, wind, nuclear and battery storage stocks' (explicit 2027 theme)",
-          "CNBC: 'Copper prices jump the most since July 2025 after Trump's 15% tariff' (copper is 95% of EV battery cost; tariffs force alternative storage architectures)",
-          "CoinDesk: 'Crypto's center of gravity moves to New York' (crypto mining operators adopting renewable PPAs to lower energy cost post-tariff shock)"
+          "U.S. NSA urgent call for post-quantum encryption upgrade; older encryption facing faster phase-out",
+          "Bitcoin developers achieve 'rough consensus' on Waystone quantum upgrade proposal; momentum building",
+          "ZEC and DASH 'steal the show' on trending crypto list; privacy coin sentiment inflecting positive"
         ],
-        "counter_view": "Trump administration may roll back renewable subsidies (IRA unraveling risk); tariff-driven cost inflation hits solar/wind capex harder than upside from grid demand; energy stocks already re-priced 50% higher since 2025 lows.",
-        "expression": "Long ICLN or CLEAN ETF / Short XLE energy ETF (sector rotation) OR individual longs: PLUG, NVEE, ENPH (solar inverter supply constraint upside)"
+        "counter_view": "Regulatory crackdown on privacy coins (MiCA deadlock in EU, U.S. scrutiny on money laundering) could reverse sentiment quickly; Waystone adoption uncertainty.",
+        "expression": "Overweight ZEC and DASH vs. broader crypto (pair trade: long ZEC, short BTC or ETH); long Bitcoin quantum-resistance theme via CoinShares/ProShares BTC or ETH products that may track upstream post-quantum upgrades; avoid illiquid quantum crypto tokens"
       },
       {
-        "thesis": "Short Nasdaq (QQQ) and long short-duration credit (HY bonds, LQD) through mid-2026 as Fed hawkishness crushes growth multiples while tariff-driven inflation keeps investment-grade yields elevated.",
-        "horizon": "1–3 months (through 2026-Q2)",
+        "thesis": "U.S. equity market leadership rotates from mega-cap tech (Nvidia, OpenAI adjacents) to industrial/defense/aerospace on tariff escalation, geopolitical tension, and AI infrastructure capex rebalance toward security-hardened chips.",
+        "horizon": "2–4 months",
         "supporting_signals": [
-          "CoinDesk: 'FOMC minutes show Fed going full hawk; Nasdaq sinks to session low' (immediate earnings pressure visible)",
-          "CoinDesk: 'Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes' (macro volatility = IG credit opportunity)",
-          "Cointelegraph: 'Bitcoin battles for $50K as US stocks fall in last 2026 trading session' (risk-off sentiment broad-based)"
+          "Trump auto tariffs + copper tariffs + Iran strike signals = defense/industrial capex priority",
+          "FAA-Air Space Intelligence AI deal signals government AI modernization (non-OpenAI/Anthropic pathway); aerospace upside",
+          "Bond market meltdown (FOMC hawkishness) hitting mega-cap growth; Nasdaq sinks to session low"
         ],
-        "counter_view": "Fed cut expectations could flip rapidly if labor data rolls over; tariff pass-through to consumer may be slower than priced, supporting growth; IG credit spreads already widened, limiting entry value.",
-        "expression": "Short QQQ / Long LQD (inverse correlation position) OR tactical short NVDA (mega-cap valuation reset) / Long TLT (duration bet on Fed pivot by mid-2026)"
+        "counter_view": "Tariff-induced recession kills all capex, including defense; corporate earnings compression outweighs geopolitical premium.",
+        "expression": "Overweight IYM (U.S. industrials) and XAR (aerospace/defense) vs. QQQ (Nasdaq 100); underweight NVDA relative to sector; rotate SPY proceeds into XLI (industrials) and XRT (retail/consumer, if tariff pass-through slower than feared); long DXY (USD strength on risk-off)"
       },
       {
-        "thesis": "Long Iran geopolitical risk premium (oil, gold, BTC as macro hedge) through 2026-Q2 as Trump military strike chatter elevates Strait of Hormuz closure probability to >15%.",
-        "horizon": "1–2 months (through 2026-Q2)",
+        "thesis": "Stablecoin and regulatory clarity arbitrage: New York's GENIUS Act stablecoin regime and Crypto center-of-gravity shift create deposit flow and token issuance opportunity; outflow from unregulated venues to NY-compliant platforms.",
+        "horizon": "3–9 months",
         "supporting_signals": [
-          "BBC: 'Iran warns it is locked and loaded, as Trump reportedly weighs major US strikes'; oil prices jumped >6% on chatter",
-          "CoinDesk: 'Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes' (Bitcoin acting as risk asset AND inflation hedge)",
-          "BBC: 'Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way' (geopolitical tension vector remains live)"
+          "New York says new stablecoin regime meets GENIUS Act standards; path to issuance now clear",
+          "Crypto's center of gravity moves to New York (CoinDesk narrative)",
+          "Latvia drawing Polish firms for crypto licenses amid MiCA deadlock; regulatory fragmentation favoring U.S. clarity"
         ],
-        "counter_view": "Trump may be bluffing to extract concessions; Iran escalation is priced into crude (WTI near $70+); market has numbed to geopolitical shocks post-2024; actual strike probability <5%.",
-        "expression": "Long BTC (up 7% intraday on Iran strikes chatter) / Long gold (GLD) / Long crude oil (USO) or WTI futures / Short SPY (risk-off allocation: 40% BTC, 30% gold, 20% oil, -20% equities)"
+        "counter_view": "Regulatory compliance capex and slow issuance approval timelines; stablecoin utility may remain limited to exchange/DeFi if TradFi rails not bridged.",
+        "expression": "Long USDC yield (lending protocols: Aave, Compound at 5-7% APY); long equities of blockchain-native stablecoin issuers (if public); long DXY on regulatory clarity premium; short offshore unregulated stablecoin tokens (if identifiable)"
       }
     ]
   }
